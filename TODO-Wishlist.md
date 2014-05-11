@@ -5,3 +5,4 @@
 * Collapse operations 
 * Introduce error bars on Curve and different plotopts for them (e.g. filled area, bars etc.)
 * Introduce new View called Scatter
+* Configure Travis to run the testmagic.py and other IPython related unittests
