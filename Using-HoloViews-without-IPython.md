@@ -19,7 +19,8 @@ layout = image + curve
 renderer = PlotRenderer.instance(fig='svg')
 
 # Example I: Set the style of the Image object
-set_options(layout, {'Image':[Options('style', cmap='jet'), Options('plot', size=150)]})
+set_options(layout, {'Image':[Options('style', cmap='jet'), 
+                              Options('plot', size=150)]})
 renderer.save(layout, 'example0')
 
 # Example II: Setting the style using the %opts magic syntax 
