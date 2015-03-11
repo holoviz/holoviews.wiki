@@ -22,7 +22,8 @@ renderer = PlotRenderer.instance(fig='svg')
 set_options(layout, {'Image':[Options('style', cmap='jet'), Options('plot', size=150)]})
 renderer.save(layout, 'example0')
 
-# Example II: Setting the style using the %opts magic syntax without needing IPython (requires pyparsing)
+# Example II: Setting the style using the %opts magic syntax 
+#             without IPython (requires pyparsing)
 from holoviews.ipython.parser import OptsSpec
 set_options(layout, OptsSpec.parse("Image (cmap='Blues')"))
 renderer.save(layout, 'example1')
