@@ -15,7 +15,7 @@ curve = Curve(coords)
 
 layout = image + curve
 
-# Create a rendered that will save to SVG
+# Create a renderer that will save to SVG
 renderer = PlotRenderer.instance(fig='svg')
 
 # Example I: Set the style of the Image object
