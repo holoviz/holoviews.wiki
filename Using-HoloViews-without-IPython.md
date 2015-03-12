@@ -38,15 +38,15 @@ renderer.save(layout, 'example_III',
               options={'Image': {'plot':  dict(size=150), 
                                  'style': dict(cmap='jet')}})
 
-# Example III: Specify the style and plot options of the Image object
+# Example IV: Specify the style and plot options of the Image object
 renderer.save(layout, 'example_IV', 
               options={'Image': {'plot':  dict(size=150), 
                                  'style': dict(cmap='jet')}})
 
-# Example IV: Specify the style using the %opts magic syntax 
+# Example V: Specify the style using the %opts magic syntax 
 #             without IPython (requires pyparsing)
 from holoviews.ipython.parser import OptsSpec
-renderer.save(image + waves, 'example_IV', 
+renderer.save(image + waves, 'example_V', 
                       options=OptsSpec.parse("Image (cmap='gray')"))
 ```
 
