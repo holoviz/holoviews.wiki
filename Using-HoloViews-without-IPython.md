@@ -35,5 +35,6 @@ renderer.save(layout, 'example_III',
 # Example IV: Setting the style using the %opts magic syntax 
 #             without IPython (requires pyparsing)
 from holoviews.ipython.parser import OptsSpec
-renderer.save(layout, 'example_IV', options=OptsSpec.parse("Image (cmap='gray')"))
+renderer.save(layout, 'example_IV', 
+                      options=OptsSpec.parse("Image (cmap='gray')"))
 ```
