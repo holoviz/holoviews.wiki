@@ -132,7 +132,6 @@ raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + waves)
 matplotlib_animation = raster_plot.anim()
 print type(matplotlib_animation)     # <class 'matplotlib.animation.FuncAnimation'>
 matplotlib_animation.save('test.mp4', fps=5)
-```
 
 # Example IV: Frame access for animations
 raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + waves)
