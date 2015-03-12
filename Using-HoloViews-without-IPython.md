@@ -8,7 +8,7 @@ Here is an example of using HoloViews in vanilla Python, setting styles in the s
 
 ```python
 import numpy as np
-from holoviews import Image, Curve, Store
+from holoviews import Image, Curve, HoloMap, Store
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -16,10 +16,15 @@ image = Image(np.sin(x**2+y**2))
 coords = [(0.1*i, np.sin(0.1*i)) for i in range(100)]
 curve = Curve(coords)
 
+curves = {phase:Curve([(0.1*i, np.sin(phase+0.1*i)) for i in range(100)])
+                             for phase in [0, np.pi/2, np.pi, np.pi*3/2]}
+waves = HoloMap(curves)
+
+# Static layout
 layout = image + curve
 
 # Create a renderer that will save to SVG
-renderer = Store.renderer.instance(fig='svg')
+renderer = Store.renderer.instance(fig='svg', holomap='gif')
 
 # Example I: Specify the style of the Image object
 renderer.save(layout, 'example_I', style=dict(Image={'cmap':'jet'}))
@@ -33,10 +38,15 @@ renderer.save(layout, 'example_III',
               options={'Image': {'plot':  dict(size=150), 
                                  'style': dict(cmap='jet')}})
 
+# Example III: Specify the style and plot options of the Image object
+renderer.save(layout, 'example_IV', 
+              options={'Image': {'plot':  dict(size=150), 
+                                 'style': dict(cmap='jet')}})
+
 # Example IV: Specify the style using the %opts magic syntax 
 #             without IPython (requires pyparsing)
 from holoviews.ipython.parser import OptsSpec
-renderer.save(layout, 'example_IV', 
+renderer.save(image + waves, 'example_IV', 
                       options=OptsSpec.parse("Image (cmap='gray')"))
 ```
 
