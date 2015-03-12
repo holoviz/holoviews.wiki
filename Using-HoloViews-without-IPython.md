@@ -78,7 +78,8 @@ wave_layout = image + curve
 renderer.save(wave_layout(options={'Image':{'style':{'cmap':'Reds'}}}), 
                          'new_customized_animation')
 
-# Note that __call__ returns a *new* object: your original objects image and curve are unchanged.
+# Note that __call__ returns a *new* object: your original 
+# objects image and curve are unchanged.
 ```
 
 #### Style III: Directly interfacing with the Plot classes
