@@ -3,7 +3,8 @@ Although IPython is a well-supported means of working with HoloViews, HoloViews 
 
 Here is an example of using HoloViews in vanilla Python, setting styles in the same way that the ``%%opts`` cell magic would be used in a Notebook. The objects are constructed, customized and then saved  to disk as SVGs:
 
-Using the renderer ``.save`` method:
+
+## Applying your chosen options while saving:
 
 ```python
 import numpy as np
