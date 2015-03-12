@@ -44,13 +44,17 @@ renderer.save(layout, 'example_IV',
 
 ```python
 import numpy as np
-from holoviews import Image, Curve, Store
+from holoviews import Image, Curve, HoloMap, Store
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
 
 coords = [(0.1*i, np.sin(0.1*i)) for i in range(100)]
 curve = Curve(coords)
+
+curves = {phase:Curve([(0.1*i, np.sin(phase+0.1*i)) for i in range(100)])
+                             for phase in [0, np.pi/2, np.pi, np.pi*3/2]}
+waves = HoloMap(curves)
 
 layout = image + curve
 
@@ -66,8 +70,13 @@ renderer.save(image(style={'cmap':'Blues'}) + curve, 'recomposed_layout')
 # Example III:  Note that the original layout and image are untouched.
 renderer.save(layout, 'original_layout')
 
-# Example IV: Request a new Layout with elements customized as desired
+# Example IV: New Layout with elements customized as desired
 renderer.save(layout(options={'Image':{'style':{'cmap':'Reds'}}}), 'new_customized_layout')
+
+# Example IV: Request a new Layout with elements customized as desired
+wave_layout = image + curve
+renderer.save(wave_layout(options={'Image':{'style':{'cmap':'Reds'}}}), 
+                         'new_customized_animation')
 
 # Note that __call__ returns a *new* object: your original objects image and curve are unchanged.
 ```
@@ -87,7 +96,7 @@ curve = Curve(coords)
 
 curves = {phase:Curve([(0.1*i, np.sin(phase+0.1*i)) for i in range(100)])
                              for phase in [0, np.pi/2, np.pi, np.pi*3/2]}
-wave_animation = HoloMap(curves)
+waves = HoloMap(curves)
 
 # Example I: Calling RasterPlot directly
 raster_plot = RasterPlot(image)
@@ -108,7 +117,7 @@ matplotlib_figure = raster_plot()
 matplotlib_figure.savefig('savefig_III', format='png')
 
 # Example III: Calling LayoutPlot to generated a customized layout animation
-raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + wave_animation)
+raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + waves)
 matplotlib_animation = raster_plot.anim()
 print type(matplotlib_animation)     # <class 'matplotlib.animation.FuncAnimation'>
 matplotlib_animation.save('test.mp4', fps=5)
