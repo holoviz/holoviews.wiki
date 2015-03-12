@@ -134,3 +134,10 @@ print type(matplotlib_animation)     # <class 'matplotlib.animation.FuncAnimatio
 matplotlib_animation.save('test.mp4', fps=5)
 ```
 
+# Example IV: Frame access for animations
+raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + waves)
+matplotlib_figure = raster_plot[3] # integer frame number
+# or matplotlib_figure = raster_plot[2.0,] # continuous coordinate dimension value
+print type(matplotlib_figure)     # <class 'matplotlib.figure.Figure'>
+matplotlib_figure.savefig('test', format='png')
+```
