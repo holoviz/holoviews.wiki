@@ -21,9 +21,9 @@ More information is available on `this wiki page <https://github.com/ioam/holovi
 
 In a regular Python session, you can look at ``print repr(obj)``. For an explanation of how this helps you index your object `see our tutorial <https://ioam.github.io/holoviews/Tutorials/Composing_Data.html>`_.
 
-**Q: Help! How do I find out the options for customizing the appearance of my object? 
+**Q: Help! How do I find out the options for customizing the appearance of my object?**
 
-First have a look at our `Options Tutorial [NO LINK]`. To find the options for your specific object cell magic ``%%output info=True`` at the top of your code cell.
+**A:**  First have a look at our `Options Tutorial [NO LINK]`. To find the options for your specific object cell magic ``%%output info=True`` at the top of your code cell.
 
 You can also view all the info available using ``Store.info(obj)``.
 
