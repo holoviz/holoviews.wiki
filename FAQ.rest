@@ -15,12 +15,17 @@ renderer.save(my_object, 'example_I', style=dict(Image={'cmap':'jet'}))
 
 More information is available on `this wiki page <https://github.com/ioam/holoviews/wiki/HoloViews-without-IPython>`_ and in this tutorial [LINK]. You may also use the ``holoviews.archive`` object directly (although it won't be able to automatically capture your data or export notebook snapshots).
 
-
 **Q: Help! I don't know how to index into my object!**
 
-**A:** If you are in the IPython Notebook you can use the cell magic ``%%output help='access'`` at the top of your code cell. We also have options ``help='display', help='object', help='all'`` that displays functionality accessible in standard Python via ``holoviews.help(obj, 'all')``.
+**A:** If you are in the IPython Notebook you can use the cell magic ``%%output info=True`` at the top of your code cell.
 
 In a regular Python session, you can look at ``print repr(obj)``. For an explanation of how this helps you index your object `see our tutorial <https://ioam.github.io/holoviews/Tutorials/Composing_Data.html>`_.
+
+**Q: Help! How do I find out the options for customizing the appearance of my object? 
+
+First have a look at our `Options Tutorial [NO LINK]`. To find the options for your specific object cell magic ``%%output info=True`` at the top of your code cell.
+
+You can also view all the info available using ``Store.info(obj)``.
 
 **Q: Why don't you let me pass** *matplotlib_option* **as a style through to matplotlib?**
 
