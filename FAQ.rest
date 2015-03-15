@@ -18,7 +18,7 @@ More information is available on `this wiki page <https://github.com/ioam/holovi
 
 **Q: Help! I don't know how to index into my object!**
 
-**A:** If you are in the IPython Notebook you can use the cell magic ``%%output help='access'`` at the top of your code cell. 
+**A:** If you are in the IPython Notebook you can use the cell magic ``%%output help='access'`` at the top of your code cell. We also have options ``help='display', help='object', help='all'`` that displays functionality accessible in standard Python via ``holoviews.help(obj, 'all')``.
 
 In a regular Python session, you can look at ``print repr(obj)``. For an explanation of how this helps you index your object `see our tutorial <https://ioam.github.io/holoviews/Tutorials/Composing_Data.html>`_.
 
