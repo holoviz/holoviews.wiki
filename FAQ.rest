@@ -22,7 +22,7 @@ More information is available on `this wiki page <https://github.com/ioam/holovi
 
 In a regular Python session, you can look at ``print repr(obj)``. For an explanation of how this helps you index your object `see our tutorial <https://ioam.github.io/holoviews/Tutorials/Composing_Data.html>`_.
 
-**Q: Why don't you let me pass $obscure_matplotlib_option as a style through to matplotlib?**
+**Q: Why don't you let me pass $matplotlib_option as a style through to matplotlib?**
 
 **A:** We have selected a subset of default allowable style options that are most commonly useful in order to hide the more arcane matplotlib options. If you need to such an option to be passed to the plotting system, you can declare this intent. For instance, say you may want the ``'filternom'`` option to be passed to matplotlib's ``imshow`` command when displaying an ``Image`` element:
 
