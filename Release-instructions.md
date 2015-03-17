@@ -1,5 +1,5 @@
 
-PyPI is very unforgiving of mistakes when releasing even if you try to rectify them quickly. It will insist on picking a new filename so beware!
+PyPI is very unforgiving of mistakes when uploading a release, even if you attempt to rectify your mistakes quickly. It will insist on picking a new filename for the next upload so beware!
 
 Instructions
 ============
