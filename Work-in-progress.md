@@ -7,3 +7,7 @@ Work in progress
 
 * Check that the pickles for notebooks on the release version can be loaded without problems.
 * JL: Fix obscure bug when compositors (undocumented!) are used with ``%%opts``
+
+* PR: Integrate ``constant_dimensions`` properly and allow constant_dimensions to be 
+set with string keys instead of dimension objects (for consistency with how we handle 
+other specified dimensions).
