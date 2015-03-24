@@ -1,5 +1,20 @@
+Changelog
+=========
 
+Version 1.0.0
+-------------
 
-* PR: Fixed formatting of columns in Tables so that they use the appropriate `Dimension` formatter.
-* PR: Fixed display of Layouts combining single Elements and HoloMaps.
-* JL: Fixed use of `reduce` for Python 2 and 3 compatibility.
+First public release.
+
+Version 1.0.1
+-------------
+
+Minor release fixing bugs and issues discovered shortly after 1.0.0. Key changes:
+
+* New separate Pandas Tutorial.  (8455abc3)
+* Silenced warnings when loading the IPython extension in IPython 3. (aaa6861b)
+* Added more useful installation options with ``setup.py``. (72ece4db)
+* Improvements and bug-fixes the the ``%%opts`` magic tab-completion. (e0ad7108)
+* ``DFrame`` now supports standard constructor for pandas dataframes. (983825c5)
+* ``Tables`` are now correctly formatted using the appropriate ``Dimension`` formatter. (588bc2a3)
+* Miscellaneous bug fixes, including Python 3 compatibility improvements.
