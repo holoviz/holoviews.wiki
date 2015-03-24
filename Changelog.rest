@@ -1,4 +1,2 @@
-Changelog
-=========
 
 New additions to be eventually added to ``CHANGELOG.rst``.
