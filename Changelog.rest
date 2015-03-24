@@ -9,7 +9,9 @@ First public release.
 Version 1.0.1
 -------------
 
-Minor release fixing bugs and issues discovered shortly after 1.0.0. Key changes:
+Minor release fixing bugs and issues discovered shortly after 1.0.0. 
+
+Highlights:
 
 * New separate Pandas Tutorial.  (8455abc3)
 * Silenced warnings when loading the IPython extension in IPython 3. (aaa6861b)
