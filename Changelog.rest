@@ -9,7 +9,7 @@ First public release.
 Version 1.0.1
 -------------
 
-Minor release fixing bugs and issues discovered shortly after 1.0.0. 
+Minor release address bugs and issues discovered shortly after 1.0.0. 
 
 Highlights:
 
