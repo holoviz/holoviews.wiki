@@ -4,7 +4,7 @@ PyPI is very unforgiving of mistakes when uploading a release, even if you attem
 Instructions
 ============
 
-1. Populate the fake pseudo-packages ``assets`` and ``notebooks`` inside ``holoviews``.
+1. Populate the fake pseudo-packages ``assets`` and ``notebooks`` and ``tests`` inside ``holoviews``.
 2. The first time you want to upload a package you need ``python setup.py register``
 3. You need a ~/.pypirc to upload credentials to PyPI.
 4. To build the compressed archive (make sure to check it!):```python setup.py sdist --formats=zip```
