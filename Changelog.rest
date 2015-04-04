@@ -1,2 +1,7 @@
 
-New additions to be eventually added to ``CHANGELOG.rst``.
+New additions to be eventually added to ``CHANGELOG.rst``:
+
+* Support list of objects in Layout and Overlay constructor (5ba1866e) [Update FAQ]
+* New .hvz file format for saving HoloViews objects (bfd5f7af)
+* Support for nbagg as a backend (09eab4f1)
+* Regular SelectionWidget now supports live rendering (eb5bf8b6) and deprecated IPySelectionWidget (f59c34c0)
