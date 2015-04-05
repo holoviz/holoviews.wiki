@@ -1,6 +1,8 @@
 It is quite difficult to express what HoloViews is to newcomers.
 
-HoloViews isn't a plotting library and it isn't an analysis library either. It could be called a 'visualization library' which, although partially correct,  fails to convey the core idea and undersell the core concept. This is because HoloViews defies categorization: it is a new, different and fundamentally more powerful way of thinking about data.
+HoloViews isn't a plotting library and it isn't an analysis library either. It could be called a 'visualization library' which, although partially correct,  fails to convey the core idea and undersell the core concept. 
+
+This issue is because HoloViews defies categorization: it is a new, different and fundamentally more powerful way of thinking about data. This isn't because HoloViews is fundamentally a radically new idea but because HoloViews extends the way we have been working with simple data (e.g scalar and string literals) to the sort of data used in real research.
 
 The classic model
 =================
@@ -43,6 +45,13 @@ This isn't the array itself but an impoverished representation of it. This can b
 >>> a
 array([0, 1, 2, ..., 7, 8, 9])
 ```
+
+The purpose of this representation is not to capture every detail of array `a` but to give us some
+idea of its structure and what it contains. What we need is enough information to be able to work with this data productively.
+
+
+
+
 
 
 
