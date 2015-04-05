@@ -31,18 +31,18 @@ is because you have printed a filename string to screen. Alternatively, the quic
 to learn about that a Python variable in memory represents (say the variable `a`) is to 
 look at its printed representation:
 
-``python
+```python
 >>> a
 array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
-``
+```
 
 This isn't the array itself but an impoverished representation of it. This can be illustrated as follows:
 
-`` python
+```python
 >>> np.set_printoptions(threshold=3)
 >>> a
 array([0, 1, 2, ..., 7, 8, 9])
-``
+```
 
 
 
