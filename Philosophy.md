@@ -65,18 +65,54 @@ printed representation *as* the data.
 This is what HoloViews is trying to achieve for more complex data structures.
 
 Note that even in our trivial example of printing the array `a`, the pipeline model of
-``data acquisition -> processing-> visualization``
+``acquisition -> processing-> visualization`` is applicable. You need to find a pointer to 
+the array in memory ('acquisition'), you need to iterate over it and build a 
+string representation ('processing' in the ``__repr__``) and then you need to render your
+string to screen ('visualization'). The reason we don't think of this simple example as
+a 'visualization' or 'rendering' task is that the process is transparently handled for
+us and occurs nearly instantaneously. The speed and ease with which this link is made is why
+we can think of the string ``array([0, 1, 2, ..., 7, 8, 9])`` as `a`.
 
-
- shown above is incorrect, just that 
 Visualization is representation
 ===============================
 
+For more complex data, the connection between the data and its representation 
+is typically broken:
 
+``
+from matplotlib import pyplot as plt
+plt.imshow(np.random.rand(10,10))
+<matplotlib.image.AxesImage at 0x7f357beade10>
+``
 
+We now have an ``AxesImage`` object (or more typically a ``Figure`` object) that is *not* 
+our data and is *no substitute for it*. Before matplotlib version 1.0, it wasn't even possible to
+pickle figure objects. Even if you were supplied an unpickled figure object say, this would
+be no substitute for the actual data. This isn't a fault of matplotlib per say, and more an issue with
+the model of having a visualization process distinct from the data itself.
 
+HoloViews, in contrast, re-establishes the connection between the data and its visual representation.
+By supplying metadata about the *semantics* of your data, the visualization comes for free, transparently
+and in the background, just as when we printed the array `a`. To illustrate:
 
+``
+>>> from holoviews import Image
+>>> data = np.random.rand(10,10)
+>>> im = Image(data)
+>>> im.data is data
+True
+``
 
+When you look at an the Image `im` in an IPython notebook, you are looking
+at an (impoverished) rendering of your data. But you are not looking at
+something separate from your data - you are looking at your *actual* data. 
 
+This is what we mean when we say that HoloViews is a new way of working with your data.
+Artificial, unnecessary distinctions that have been introduced
+ (mainly for historical reasons) when dealing with more complex data
+structures are dissolved once more. This restores an older, better way of
+working with your data where representation and the data itself remain intertwined.
 
-
+The face presented to you is no longer some foreign, hollow mask to
+be promptly discarded. What you see, is an adjustable reflection, one
+of the many face of your actual data.
