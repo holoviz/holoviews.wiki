@@ -7,12 +7,11 @@ The old model
 
 The process of either plotting or visualizing data has historically been seen as a separate process from the actual generation or acquisition of the data itself.
 
-`
-+----------------+                                              
-|  Initial data  |    +-------------------+     +--------------+
-|  generation or +----+Processing/Analysis+-----+Visualization |
-|  acquisition   |    +-------------------+     +--------------+
-+----------------+                                              
-`
+
+    +----------------+                                              
+    |  Initial data  |    +-------------------+     +--------------+
+    |  generation or +----+Processing/Analysis+-----+Visualization |
+    |  acquisition   |    +-------------------+     +--------------+
+    +----------------+                                              
 
 A simplified although The classic pipeline 
