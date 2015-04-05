@@ -79,11 +79,11 @@ Visualization is representation
 For more complex data, the connection between the data and its representation 
 is typically broken:
 
-``
+```python
 from matplotlib import pyplot as plt
 plt.imshow(np.random.rand(10,10))
 <matplotlib.image.AxesImage at 0x7f357beade10>
-``
+```
 
 We now have an ``AxesImage`` object (or more typically a ``Figure`` object) that is *not* 
 our data and is *no substitute for it*. Before matplotlib version 1.0, it wasn't even possible to
@@ -95,13 +95,13 @@ HoloViews, in contrast, re-establishes the connection between the data and its v
 By supplying metadata about the *semantics* of your data, the visualization comes for free, transparently
 and in the background, just as when we printed the array `a`. To illustrate:
 
-``
+```python
 >>> from holoviews import Image
 >>> data = np.random.rand(10,10)
 >>> im = Image(data)
 >>> im.data is data
 True
-``
+```
 
 When you look at an the Image `im` in an IPython notebook, you are looking
 at an (impoverished) rendering of your data. But you are not looking at
