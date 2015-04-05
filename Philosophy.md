@@ -23,7 +23,7 @@ Although more interactive workflows as exemplified by the IPython Notebook are b
 more common, these artificial distinctions persist. Fundamentally, the philosophy
 behind HoloViews is that data without a visualization is meaningless, and that 
 a visualization that does not contain the corresponding data is impoverished and unsuitable
-for research.
+for use in research.
 
 Representation is everything
 ============================
