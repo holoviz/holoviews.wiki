@@ -11,3 +11,8 @@ Additional changes [NOT IMPLEMENTED YET]
 
 * Support for valid Unicode attribute names in Python 3.
 * cythonordereddict added to extra 
+
+TODO just after release:
+
+* Update the logistic map notebook and FAQ item for unicode issue.
+
