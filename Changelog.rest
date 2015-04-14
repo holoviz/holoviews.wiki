@@ -8,9 +8,11 @@ New additions to be eventually added to ``CHANGELOG.rst``:
 * New .hvz file format for saving HoloViews objects (bfd5f7af)
 * New ``Polygon`` element type (d1ec8ec8)
 
+* Suppress ffmpeg warning when checking matplotlib.anim
 * cythonordereddict added to extra 
 
 TODO just after release:
 
 * Update the logistic map notebook and FAQ item for unicode issue.
+* Mention that ffmpeg/imagemagick are optional dependencies (non pip-installable)
 
