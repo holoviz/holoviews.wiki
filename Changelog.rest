@@ -1,17 +1,23 @@
 
 New additions to be eventually added to ``CHANGELOG.rst``:
 
-* Support list of objects in Layout and Overlay constructor (5ba1866e) [Update FAQ]
-* Support for valid Unicode attribute names in Python 3 (609a8454)
+What's new:
+
 * Support for nbagg as a backend (09eab4f1)
-* Regular SelectionWidget now supports live rendering (eb5bf8b6) and deprecated IPySelectionWidget (f59c34c0)
 * New .hvz file format for saving HoloViews objects (bfd5f7af)
 * New ``Polygon`` element type (d1ec8ec8)
+* Improved Unicode support throughout and support for unicode in attribute names for Python 3 (609a8454)
+* Regular SelectionWidget now supports live rendering (eb5bf8b6) and deprecated IPySelectionWidget (f59c34c0)
 
+API extensions:
 
-* Suppress ffmpeg warning when checking matplotlib.anim
-* cythonordereddict added to extra
-* API changes
+* Support list of objects in Layout and Overlay constructor (5ba1866e) [Update FAQ]
+
+Backwards incompatible API changes:
+
+* ``xlim``, ``ylim``, ``zlim``, ``xlabel``, ``ylabel`` and ``zlabel`` have been  decprecated
+* Plotting options ``show_xaxis`` and ``show_yaxis`` renamed to ``xaxis`` and ``yaxis`` respectively.
+
 
 TODO just after release:
 
