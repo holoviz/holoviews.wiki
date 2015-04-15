@@ -16,6 +16,7 @@ Backward incompatible changes:
 * Plotting options ``show_xaxis`` and ``show_yaxis`` renamed to ``xaxis`` and ``yaxis`` respectively (13393f2a).
 * Deprecated IPySelectionWidget (f59c34c0)
 
+And lots of bug fixes!
 
 
 TODO just after release:
