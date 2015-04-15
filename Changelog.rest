@@ -11,7 +11,7 @@ What's new:
 
 API extensions:
 
-* Support list of objects in Layout and Overlay constructor (5ba1866e) [Update FAQ]
+* Support list of objects in Layout and Overlay constructor (5ba1866e)
 
 API changes and deprecation:
 
@@ -24,4 +24,4 @@ TODO just after release:
 
 * Update the logistic map notebook and FAQ item for unicode issue.
 * Mention that ffmpeg/imagemagick are optional dependencies (non pip-installable)
-
+* Update FAQ about Overlay constructor for np.sum replacement
