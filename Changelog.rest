@@ -12,7 +12,7 @@ What's new:
 
 Backward incompatible changes:
 
-* ``xlim``, ``ylim``, ``zlim``, ``xlabel``, ``ylabel`` and ``zlabel`` have been  decprecated (081d4123)
+* ``xlim``, ``ylim``, ``zlim``, ``xlabel``, ``ylabel`` and ``zlabel`` have been  deprecated (081d4123)
 * Plotting options ``show_xaxis`` and ``show_yaxis`` renamed to ``xaxis`` and ``yaxis`` respectively (13393f2a).
 * Deprecated IPySelectionWidget (f59c34c0)
 
