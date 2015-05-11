@@ -24,3 +24,9 @@ TODO just after release:
 * Update the logistic map notebook and FAQ item for unicode issue.
 * Mention that ffmpeg/imagemagick are optional dependencies (non pip-installable)
 * Update FAQ about Overlay constructor for np.sum replacement
+
+
+# NEXT VERSION
+
+* figure_* options now fig_*
+* vertical_spacing and horizontal_spacing now vspace and hspace.
