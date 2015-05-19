@@ -1,6 +1,11 @@
 
 PyPI is very unforgiving of mistakes when uploading a release, even if you attempt to rectify your mistakes quickly. It will insist on picking a new filename for the next upload so beware!
 
+
+**MAKE SURE TO PUSH ANNOTATED TAGS \*THEN\* MARK AS A RELEASE ON GITHUB \*AFTERWARDS\*!**
+
+If you don't do that then the 'release' on GitHub an annotated tag *isn't* generated which means it won't work properly with ``param.Version``
+
 Instructions
 ============
 
