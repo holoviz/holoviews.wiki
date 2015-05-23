@@ -43,6 +43,7 @@ Features:
 * Several fixes to ``Raster`` element including image sampling etc
 * Fixes to to the select method.
 * Made the ``__call__`` method more general and consistent.
+* Improved the constructor of the ``Path`` element.
 
 Changes and deprecations:
 
