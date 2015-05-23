@@ -26,11 +26,25 @@ TODO just after release:
 * Update FAQ about Overlay constructor for np.sum replacement
 
 
-# NEXT VERSION
+Version 1.1.5
+=============
 
+Features:
 
-new element, optimizations, options system fixes, gridspaces with inner axes, new widgets layout, css option, more powerful layouts, sizing and aspects, fixes to raster, image, sampling etc, ErrorBars, select fixes
+* Support for holoviews.rc files.
+* New ``ErrorBars`` element. [any other new elements?]
+* Many major new speed optimizations especially with respect to identifier sanitization.
+* Important fixes to inheritance in the options system.
+* Gridspaces with inner axes
+* Improved widget layout in the notebook.
+* New options for setting css and fonts sizes easily via plot options
+* More powerful layouts including the aspect_weight parameter for adjusting the layout.
+* Fixes to sizing and positioning of elements with varying aspect ratios in Layouts.
+* Several fixes to ``Raster`` element including image sampling etc
+* Fixes to to the select method.
 
+Changes and deprecations:
 
 * figure_* options now fig_*
+* Deprecation of the confusing origin style option for Raster elements.
 * vertical_spacing and horizontal_spacing now vspace and hspace.
