@@ -42,6 +42,7 @@ Features:
 * Fixes to sizing and positioning of elements with varying aspect ratios in Layouts.
 * Several fixes to ``Raster`` element including image sampling etc
 * Fixes to to the select method.
+* Made the ``__call__`` method more general and consistent.
 
 Changes and deprecations:
 
