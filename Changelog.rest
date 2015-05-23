@@ -28,5 +28,9 @@ TODO just after release:
 
 # NEXT VERSION
 
+
+new element, optimizations, options system fixes, gridspaces with inner axes, new widgets layout, css option, more powerful layouts, sizing and aspects, fixes to raster, image, sampling etc, ErrorBars, select fixes
+
+
 * figure_* options now fig_*
 * vertical_spacing and horizontal_spacing now vspace and hspace.
