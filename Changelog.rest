@@ -39,7 +39,7 @@ Features:
 * Improved widget layout in the notebook.
 * New options for setting css and fonts sizes easily via plot options
 * More powerful layouts including the aspect_weight parameter for adjusting the layout.
-* Fixes to sizing and positioning of elements with varying aspect ratios in Layouts.
+* New ``aspect_weight`` parameter in Layout and fixed handling of elements with non-square aspect ratios.
 * Several fixes to ``Raster`` element including image sampling etc
 * Fixes to to the select method.
 * Made the ``__call__`` method more general and consistent.
