@@ -44,6 +44,7 @@ Features:
 * Fixes to to the select method.
 * Made the ``__call__`` method more general and consistent.
 * Improved the constructor of the ``Path`` element.
+* Experimental support for PDF output
 
 Changes and deprecations:
 
