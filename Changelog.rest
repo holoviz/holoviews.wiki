@@ -32,8 +32,8 @@ Version 1.1.5
 Features:
 
 * Support for holoviews.rc files.
-* New ``ErrorBars`` element. [any other new elements?]
-* Many major new speed optimizations especially with respect to identifier sanitization.
+* New ``ErrorBars`` and ``Empty`` elements. [any other new elements?]
+* Many major new speed optimizations that apply to HoloMaps.
 * Important fixes to inheritance in the options system.
 * Gridspaces with inner axes
 * Improved widget layout in the notebook.
