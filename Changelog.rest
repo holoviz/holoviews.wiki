@@ -59,4 +59,4 @@ Version 1.2.1
 * Updated depth parameter on HoloMap.
 * No more flickering.
 * Fixed a bug in __call__ when label is set.
-* Fixed bug in Histogram extents.
+* Fixed bug in Histogram extents when overlaid.
