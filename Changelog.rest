@@ -52,3 +52,11 @@ Changes and deprecations:
 * figure_* options now fig_*
 * Deprecation of the confusing origin style option for Raster elements.
 * vertical_spacing and horizontal_spacing now vspace and hspace.
+
+Version 1.2.1
+=============
+
+* Updated depth parameter on HoloMap.
+* No more flickering.
+* Fixed a bug in __call__ when label is set.
+* Fixed bug in Histogram extents.
