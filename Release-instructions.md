@@ -4,6 +4,13 @@ PyPI is very unforgiving of mistakes when uploading a release, even if you attem
 
 **MAKE SURE TO PUSH ANNOTATED TAGS \*THEN\* MARK AS A RELEASE ON GITHUB \*AFTERWARDS\*!**
 
+e.g 
+
+```bash
+git tag -a v1.2 -m 'Version 1.2'
+git push --tags
+```
+
 If you don't do that then the 'release' on GitHub an annotated tag *isn't* generated which means it won't work properly with ``param.Version``
 
 Instructions
