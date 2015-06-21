@@ -19,8 +19,8 @@ Instructions
 1. Populate the fake pseudo-packages ``assets`` and ``notebooks`` and ``tests`` inside ``holoviews``.
 2. The first time you want to upload a package you need ``python setup.py register``
 3. You need a ~/.pypirc to upload credentials to PyPI.
-4. To build the compressed archive (make sure to check it!):```python setup.py sdist --formats=zip```
-5. Finally, once you are sure it is all perfectly documented, no typos at all etc and contains vaguely the correct files you can use ```python setup.py sdist --formats=zip upload```
+4. To build the compressed archive (make sure to check it!):```HOLOVIEWS_RELEASE=True python setup.py sdist --formats=zip```
+5. Finally, once you are sure it is all perfectly documented, no typos at all etc and contains vaguely the correct files you can use ```HOLOVIEWS_RELEASE=True python setup.py sdist --formats=zip upload```
 6. Make sure to grep the documentation for the old version number and update it as appropriate.
 
 Next release
