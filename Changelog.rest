@@ -64,6 +64,8 @@ Version 1.2.1
 Version 1.3.0
 =============
 
+* Refactor of rendering system to be completely backend independent. Enables use of HoloViews with new plotting libraries and APIs (e.g bokeh).
+* Improvements to JavasScript widgets to help eliminate flickering issues.
 * For better LaTeX support, the $ symbol is removed from attribute sanitization. The old behavior can be restored as follows:
 
 ```python
