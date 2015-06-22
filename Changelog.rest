@@ -78,3 +78,5 @@ API changes
 from holoviews.core.util import sanitize_identifier
 sanitize_identifier.eliminations.remove('dollar')
 ```
+
+* Relabel depth of 1 for AdjointLayouts.
