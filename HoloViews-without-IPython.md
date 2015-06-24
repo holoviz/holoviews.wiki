@@ -98,10 +98,12 @@ renderer.save(wave_layout(options={'Image':{'style':{'cmap':'Reds'}}}),
 
 #### Style III: Directly interfacing with the Plot classes
 
+Note that this style is of interest to developers and makes uses the interface to ``MPLPlot`` instances used ``MPLRenderer``.
+
 ```python
 import numpy as np
-from holoviews import Image, Curve, HoloMap, 
-from holoviews.plotting import LayoutPlot, RasterPlot
+from holoviews import Image, Curve, HoloMap
+from holoviews.plotting.mpl import LayoutPlot, RasterPlot
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -115,21 +117,20 @@ waves = HoloMap(curves)
 
 # Example I: Calling RasterPlot directly
 raster_plot = RasterPlot(image)
-matplotlib_figure = raster_plot()
-print type(matplotlib_figure)     # <class 'matplotlib.figure.Figure'>
-matplotlib_figure.savefig('savefig_I', format='png')
-
+raster_plot.update(0)
+print type(raster_plot.state)     # <class 'matplotlib.figure.Figure'>
+raster_plot.state.savefig('savefig_I', format='png')
 
 # Example I: Calling RasterPlot directly with a customized Image
 raster_plot = RasterPlot(image(style={'cmap':'Blues'}))
-matplotlib_figure = raster_plot()
-matplotlib_figure.savefig('savefig_II', format='png')
+raster_plot.update(0)
+raster_plot.state.savefig('savefig_II', format='png')
 
 
 # Example III: Calling LayoutPlot directly with a customized layout
 raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + curve)
-matplotlib_figure = raster_plot()
-matplotlib_figure.savefig('savefig_III', format='png')
+raster_plot.update(0)
+raster_plot.state.savefig('savefig_III', format='png')
 
 # Example III: Calling LayoutPlot to generated a customized layout animation
 raster_plot = LayoutPlot(image(style={'cmap':'Blues'}) + waves)
