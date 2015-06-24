@@ -9,6 +9,7 @@ Here is an example of using HoloViews in vanilla Python, setting styles in the s
 ```python
 import numpy as np
 from holoviews import Image, Curve, HoloMap, Store
+from holoviews.plotting.mpl import MPLRenderer
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -24,23 +25,23 @@ waves = HoloMap(curves)
 layout = image + curve
 
 # Create a renderer that will save to SVG
-renderer = Store.renderer.instance(fig='svg', holomap='gif')
+renderer = MPLRenderer.instance(fig='svg', holomap='gif')
 
 # Example I: Specify the style of the Image object
 renderer.save(layout, 'example_I', style=dict(Image={'cmap':'jet'}))
 
 # Example II: Specify the style and plot options of the Image object
 renderer.save(layout, 'example_II', style=dict(Image={'cmap':'Blues'}),
-                                    plot= dict(Image={'size':150}))
+                                    plot= dict(Image={'fig_size':150}))
 
 # Example III: Specify the style and plot options of the Image object
 renderer.save(layout, 'example_III', 
-              options={'Image': {'plot':  dict(size=150), 
+              options={'Image': {'plot':  dict(fig_size=150), 
                                  'style': dict(cmap='jet')}})
 
 # Example IV: Specify the style and plot options of the Image object
 renderer.save(layout, 'example_IV', 
-              options={'Image': {'plot':  dict(size=150), 
+              options={'Image': {'plot':  dict(fig_size=150), 
                                  'style': dict(cmap='jet')}})
 
 # Example V: Specify the style using the %opts magic syntax 
