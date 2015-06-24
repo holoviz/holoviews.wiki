@@ -81,3 +81,4 @@ sanitize_identifier.eliminations.remove('dollar')
 
 * Relabel depth of 1 for AdjointLayouts.
 * The default holomap mode is no 'widgets', not 'auto'.
+* The constructor of ``OptionTree`` is improved and option trees now have an readable, evalable, repr.
