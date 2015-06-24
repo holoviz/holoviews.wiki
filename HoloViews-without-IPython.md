@@ -11,7 +11,6 @@ Note: This page was last updated just prior to the release of version 1.3.0.
 ```python
 import numpy as np
 from holoviews import Image, Curve, HoloMap, Store
-from holoviews.plotting.mpl import MPLRenderer
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -27,7 +26,7 @@ waves = HoloMap(curves)
 layout = image + curve
 
 # Create a renderer that will save to SVG
-renderer = MPLRenderer.instance(fig='svg', holomap='gif')
+renderer = Store.renderers['matplotlib'].instance(fig='svg', holomap='gif')
 
 # Example I: Specify the style of the Image object
 renderer.save(layout, 'example_I', style=dict(Image={'cmap':'jet'}))
@@ -58,7 +57,6 @@ renderer.save(image + waves, 'example_V',
 ```python
 import numpy as np
 from holoviews import Image, Curve, HoloMap, Store
-from holoviews.plotting.mpl import MPLRenderer
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -73,7 +71,7 @@ waves = HoloMap(curves)
 layout = image + curve
 
 # Create a renderer that will save to PNG
-renderer = MPLRenderer.instance(fig='png')
+renderer = Store.renderers['matplotlib'].instance(fig='png')
 
 # Example I: Save the default Layout
 renderer.save(layout, 'initial_layout')
