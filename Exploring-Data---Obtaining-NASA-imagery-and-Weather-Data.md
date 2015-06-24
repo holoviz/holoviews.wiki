@@ -30,3 +30,25 @@ surface_data = np.concatenate([arr[..., np.newaxis] for arr in surface_data], ax
 nearsrfc_data = np.concatenate([arr[..., np.newaxis] for arr in nearsrfc_data], axis=3)
 np.savez_compressed('hurricane.npz', dates=dates, surface=surface_data, near_surface=nearsrfc_data)
 ```
+
+and for the weather data of cities on the Eastern seaboard at the same time:
+
+```python
+vdims = [temp_dim, humidity, pressure, wind]
+cities = ['New York', 'Washington DC', 'Santiago de Cuba']
+main_cols = ['temp', 'humidity', 'pressure']
+
+tables = HoloMap(kdims=['City', date_dim])
+if live:
+    def remap_keys(mapping):
+        return [OrderedDict([('key', k), ('value', v)]) for k, v in mapping.iteritems()]
+    for city, (ts, date) in product(cities, zip(timestamps, dates)):
+        weather_url="http://api.openweathermap.org/data/2.5/history/city?q={city}&type=hour&start={start}&cnt=1"
+        city_data = json.load(urlopen(weather_url.format(city=city.replace(' ','_'), start=ts)))
+        for data in city_data.get('list', []):
+            main_data = [data['main'].get(c, 0)-(271.15 if 'temp' in c else 0) for c in main_cols]
+            wind_data = (data['wind'].get('speed', np.NaN) * 3.6,)
+            tables[city, date] = ItemTable(zip(vdims, tuple(main_data)+wind_data))
+    with open('weather.json', 'wb') as jsonf:
+        json.dump(remap_keys(tables.table().data), jsonf)
+```
