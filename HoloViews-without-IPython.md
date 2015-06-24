@@ -56,6 +56,7 @@ renderer.save(image + waves, 'example_V',
 ```python
 import numpy as np
 from holoviews import Image, Curve, HoloMap, Store
+from holoviews.plotting.mpl import MPLRenderer
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
 image = Image(np.sin(x**2+y**2)) 
@@ -70,7 +71,7 @@ waves = HoloMap(curves)
 layout = image + curve
 
 # Create a renderer that will save to PNG
-renderer = Store.renderer.instance(fig='png')
+renderer = MPLRenderer.instance(fig='png')
 
 # Example I: Save the default Layout
 renderer.save(layout, 'initial_layout')
