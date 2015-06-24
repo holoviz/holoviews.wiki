@@ -80,3 +80,4 @@ sanitize_identifier.eliminations.remove('dollar')
 ```
 
 * Relabel depth of 1 for AdjointLayouts.
+* The default holomap mode is no 'widgets', not 'auto'.
