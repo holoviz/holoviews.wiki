@@ -65,12 +65,16 @@ Version 1.3.0
 =============
 
 * Refactor of rendering system to be completely backend independent. Enables use of HoloViews with new plotting libraries and APIs (e.g bokeh).
+
+* Fully generalized and abstracted plotting backends making matplotlib only one possible backend. This will allow for other plotting libraries to be used in future (e.g bokeh). 
+
 * Improvements to JavasScript widgets to help eliminate flickering issues.
+
+* %%opts line magic may be used multiple times within the same cell.
 
 API changes
 ~~~~~~~~~~~
 
-* Fully generalized and abstracted plotting backends making matplotlib only one possible backend. This will allow for other plotting libraries to be used in future (e.g bokeh). 
 
 * ``%output`` cell and line magic continue to support 'd3' and 'nbagg' options in this release, but these will be deprecated in favor of 'matplotlib:d3' and 'matplotlib:nbagg'.
 
