@@ -22,8 +22,3 @@ Instructions
 4. To build the compressed archive (make sure to check it!):```HOLOVIEWS_RELEASE=True python setup.py sdist --formats=zip```
 5. Finally, once you are sure it is all perfectly documented, no typos at all etc and contains vaguely the correct files you can use ```HOLOVIEWS_RELEASE=True python setup.py sdist --formats=zip upload```
 6. Make sure to grep the documentation for the old version number and update it as appropriate.
-
-Next release
-============
-
-* Remember to update the FAQ item regarding ``from_values`` for ``Layout`` and ``Overlay``.
