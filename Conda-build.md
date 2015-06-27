@@ -5,11 +5,11 @@ meta.yaml
 ```bash
 package:
   name: holoviews
-  version: 1.2.0
+  version: 1.3.0
 
 source:
   git_url: https://github.com/ioam/holoviews.git
-  git_tag: v1.2.0
+  git_tag: v1.3.0
 
 requirements:
   build:
