@@ -8,12 +8,14 @@ package:
   version: 1.3.0
 
 source:
-  git_url: https://github.com/ioam/holoviews.git
-  git_tag: v1.3.0
+  path: .
 
 requirements:
   build:
     - python
+    - param
+    - numpy
+    - setuptools
   run:
     - python
     - param
@@ -27,6 +29,8 @@ about:
   summary: Composable, declarative data structures for building complex visualizations easily.
   license: BSD
 ```
+
+Note that the build dependencies are needed otherwise ``conda build .`` complains.
 
 build.sh
 
