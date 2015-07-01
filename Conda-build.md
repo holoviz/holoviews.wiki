@@ -1,3 +1,9 @@
+Run this first:
+
+```
+pyclean .
+```
+
 These two files are needed:
 
 meta.yaml
