@@ -10,6 +10,7 @@ Note: This page was last updated just prior to the release of version 1.3.0.
 
 ```python
 import numpy as np
+import holoviews.plotting
 from holoviews import Image, Curve, HoloMap, Store
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
@@ -56,6 +57,7 @@ renderer.save(image + waves, 'example_V',
 
 ```python
 import numpy as np
+import holoviews.plotting
 from holoviews import Image, Curve, HoloMap, Store
 
 x,y = np.mgrid[-50:51, -50:51] * 0.1
