@@ -2,7 +2,7 @@
 Current problems
 ================
 
-* ``.data`` is typically a numpy array and therefore not something that can be dynamically resolved.
+* ``.data`` is typically a numpy array and therefore not something that can be dynamically resolved. This is an issue when working with large datasets.
 
 * ``.data`` only has a single dtype as record arrays are not supported. This means multiple value dimensions with varying types are *not* currently respected.
 
