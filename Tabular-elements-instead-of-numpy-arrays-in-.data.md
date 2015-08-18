@@ -64,5 +64,11 @@ General code structure
   + Conditional logic may be needed everywhere ``.data`` is accessed/used. This could be made easier with a utility to convert tabular types to numpy arrays (which the existing code expects) as long as *the numpy array is not lossy when heterogeneous dimension types as employed*. If this condition is violated, it might be best to 
   + Apart from these separate tabular to array utilities, the new API should fundamentally be about tables and not arrays (i.e focus on the dimensions).
 
+Misc. suggestions (no longer favoured)
+======================================
+
+* The concept of 'virtual' dimensions which make a tabular object look like it has additional columns when the values are actually dynamically computed (e.g via a function).
+
+
 
 
