@@ -79,6 +79,11 @@ Proposed class hierarchy
 
 * Initially ``Table`` and ``DFrame`` can be the first concrete instances of ``Tabular``.
 
+Further suggestions
+===================
+
+* Numpy arrays could always be up-converted to a tabular format as the former is a impoverished source of data. Then ``.data`` could always be tabular. Arrays could still be accepted in the constructor and pickling could still work by up-converting elements where .data is in the form of numpy arrays. Would probably still want to have utilities to turn tables into arrays to make porting operations easier.
+
 Minimal necessary API
 =====================
 
