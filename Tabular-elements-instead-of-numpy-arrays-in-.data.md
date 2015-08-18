@@ -35,7 +35,9 @@ Specific implementation issues
 
 * Chart types fit naturally into the tabular scheme but some elements are not so obvious:
 
-  + Raster types should have a single tabular cell in a column, one for each value dimensions (i.e RGB as three arrays?) with no key dimensions. This is a special case as the key dimensions are implicit in the array and you don't want to expand out a table for each value in the array. This is not ideal so maybe Raster types should not support tabular data at all? Maybe they can support an equivalent for array like data at a later date? Does it make much sense for raster to actually be interchangeable with tabular types in practice (``HeatMap`` being an exception)?
+  + Raster types should have a single tabular cell in a column, one for each value dimensions (i.e RGB as three arrays?) with no key dimensions. This is a special case as the key dimensions are implicit in the array and you don't want to expand out a table for each value in the array. This is not ideal so maybe Raster types should not support tabular data at all? Maybe they can support an equivalent for array like data at a later date? Does it make much sense for raster to actually be interchangeable with tabular types in practice (``HeatMap`` being an exception)? 
+
+  This is a priority to consider as Raster types are what we are using quite heavily at this time.
 
   + Histograms currently have a confusing ``(edges, values)`` tuple where edges is one longer in length than the values. Instead, the tabular version should have the key dimensions as column labels where the values are tuples expressing each value bin. For instance:
 
@@ -72,6 +74,11 @@ Proposed class hierarchy
 * Maybe ``Tabular`` will be the base-class that defines the necessary API for the storage mechanism?
 
 * Initially ``Table`` and ``DFrame`` can be the first concrete instances of ``Tabular``.
+
+Minimal necessary API
+=====================
+
+* 
 
 Misc. suggestions (no longer favoured)
 ======================================
