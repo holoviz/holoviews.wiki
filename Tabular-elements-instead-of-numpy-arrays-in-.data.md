@@ -30,6 +30,10 @@ General implementation issues
 
 * We have generally *not* expected .data to be mutated without the creation of a new element. If you have a 'shared' table, is re-rendering of stale data an issue or not? I think that if the data is stale because you haven't re-rendered it, that is your own fault.
 
+* How will ``TableConversion`` be made general to handle all table types?
+
+* What mechanism will allow you to pick the default tabular class to use (e.g if you want pandas ``DataFrames`` to be used by default inside of the ``NdMapping`` class that is part of the core?
+
 Specific implementation issues
 ==============================
 
@@ -78,13 +82,17 @@ Proposed class hierarchy
 Minimal necessary API
 =====================
 
-* 
+* A means to get all the values along a dimension (i.e ``dimension_values``).
+
+* A means to elect values from value dimensions by slicing/selecting on key dimensions. This includes indexing all the key dimensions and picking one or more value dimensions.
+
+* In other words, this means supporting the existing semantics of ``Table.__getitem__`` in any new tabular type.
+
+* For tabular representation, the current methods of ``Tabular`` need to be supported: ``cell_type``, ``rows``, ``cols``, ``pprint_cell``.
+
+
 
 Misc. suggestions (no longer favoured)
 ======================================
 
 * The concept of 'virtual' dimensions which make a tabular object look like it has additional columns when the values are actually dynamically computed (e.g via a function).
-
-
-
-
