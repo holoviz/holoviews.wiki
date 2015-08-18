@@ -64,6 +64,15 @@ General code structure
   + Conditional logic may be needed everywhere ``.data`` is accessed/used. This could be made easier with a utility to convert tabular types to numpy arrays (which the existing code expects) as long as *the numpy array is not lossy when heterogeneous dimension types as employed*. If this condition is violated, it might be best to 
   + Apart from these separate tabular to array utilities, the new API should fundamentally be about tables and not arrays (i.e focus on the dimensions).
 
+Proposed class hierarchy
+========================
+
+* If ``Bars`` is refactored, there may be no more need for ``NdElement``.
+
+* Maybe ``Tabular`` will be the base-class that defines the necessary API for the storage mechanism?
+
+* Initially ``Table`` and ``DFrame`` can be the first concrete instances of ``Tabular``.
+
 Misc. suggestions (no longer favoured)
 ======================================
 
