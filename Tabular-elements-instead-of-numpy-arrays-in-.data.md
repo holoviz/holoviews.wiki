@@ -82,9 +82,9 @@ Proposed class hierarchy
 Minimal necessary API
 =====================
 
-* A means to get all the values along a dimension (i.e ``dimension_values``).
+* A means to get all the values along a dimension (i.e ``dimension_values``). Values need to returned as either a list or a numpy array as necessary.
 
-* A means to elect values from value dimensions by slicing/selecting on key dimensions. This includes indexing all the key dimensions and picking one or more value dimensions.
+* A means to elect values from value dimensions by slicing/selecting on key dimensions. This includes indexing all the key dimensions and picking one or more value dimensions. Again, a numpy array or list could be returned.
 
 * In other words, this means supporting the existing semantics of ``Table.__getitem__`` in any new tabular type.
 
