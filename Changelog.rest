@@ -99,6 +99,6 @@ Version 1.4.0
 * Ability to style a single object across multiple plotting backends with pickle support.
 * ``DynamicMap`` allows HoloMap data to be generated on-the-fly when using a live server. Allows visualization of unbounded data streams.
 * Easy definition of custom aliases for group, label and Dimension names, allowing easier use of LaTeX. [Link to Issue?]
-* Support for standalone static HTML export of output.
+* Support for standalone static HTML export of any output format, including javascript widgets.
 * Optional support for saving widget data to separate JSON file (mention this or is this a bit WIP?)
 * New ``Trisurface`` and ``QuadMesh`` elements. (any more I missed?)
