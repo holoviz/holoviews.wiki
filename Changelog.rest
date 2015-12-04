@@ -103,3 +103,7 @@ Version 1.4.0
 * Support for standalone static HTML export of any output format, including javascript widgets.
 * Optional support for saving widget data to separate JSON file (mention this or is this a bit WIP?)
 * New ``Trisurface`` and ``QuadMesh`` elements. (any more I missed?)
+
+API Changes
+
+* Dimension formatter ...
