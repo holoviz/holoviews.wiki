@@ -94,10 +94,11 @@ sanitize_identifier.eliminations.remove('dollar')
 Version 1.4.0
 =============
 
-* Direct support for pandas DataFrames in Charts and Tables. (Data API)
+* Direct support for pandas DataFrames in Charts and Tables and elements can act as data sources for other elements. (Data API)
 * New `bokeh <http://bokeh.pydata.org/en/latest/>`_ backend for fast, interactive plotting.
 * Ability to style a single object across multiple plotting backends with pickle support.
 * ``DynamicMap`` allows HoloMap data to be generated on-the-fly when using a live server. Allows visualization of unbounded data streams.
+* Consistent indexing semantics for all Elements. ( bit of a lie..not sure about Paths/Contours)
 * Easy definition of custom aliases for group, label and Dimension names, allowing easier use of LaTeX. [Link to Issue?]
 * Support for standalone static HTML export of any output format, including javascript widgets.
 * Optional support for saving widget data to separate JSON file (mention this or is this a bit WIP?)
