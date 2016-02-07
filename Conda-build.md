@@ -1,5 +1,11 @@
 Run this first:
 
+***NOTE: DOn't forget to build for Python 3 versions!**
+
+```
+conda build --python 3.4 .
+```
+
 ```
 pyclean .
 ```
