@@ -1,6 +1,6 @@
 Run this first:
 
-***NOTE: Don't forget to build for Python 3 versions!**
+## Don't forget to build for Python 3 versions!
 
 ```
 conda build --python 3.4 .
@@ -21,62 +21,15 @@ __version__._commit_count=87
 
 2. The corresponding meta.yaml should be marked with the bumped version. In this case ``1.5.1dev1``.
 
+## Tips
+
+On linux:
 
 ```
 pyclean .
 ```
 
-These two files are needed:
-
-meta.yaml
-
-```bash
-package:
-  name: holoviews
-  version: 1.3.0
-
-source:
-  path: .
-
-requirements:
-  build:
-    - python
-    - param
-    - numpy
-    - setuptools
-  run:
-    - python
-    - param
-    - numpy
-    - matplotlib
-    - ipython-notebook
-    - lancet
-
-about:
-  home: www.holoviews.org
-  summary: Composable, declarative data structures for building complex visualizations easily.
-  license: BSD
-```
-
-Note that the build dependencies are needed otherwise ``conda build .`` complains.
-
-build.sh
-
-```bash
-#!/bin/bash
-
-$PYTHON setup.py install
-```
-
-* Then you can do ``conda build .`` in the top-level directory.
-
-* Then you need to do ``conda install binstar``
-
-* You can edit the following archive before running the following command to upload:
-
-```
-binstar upload /home/user/miniconda/conda-bld/linux-64/lancet-0.9.0-py27_0.tar.bz2
-```
+In file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
 
 ## For PyPI uploads
 
