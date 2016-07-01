@@ -45,3 +45,107 @@ HOLOVIEWS_RELEASE=True python setup.py sdist
 binstar upload dist/holoviews-1.2.0.tar.gz
 ```
 
+Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
+
+```bash
+#!/bin/bash
+echo
+echo "1. Make sure you are signed in to the right anaconda account"
+echo "   anaconda login"
+echo
+echo "3. Make sure to specify the version to this script e.g 1.5.1dev2"
+DEV_VERSION=$1
+
+echo "3. Make sure that the commit SHA and commit number is set in __version__:"
+
+echo """
+__version__ = param.Version(release=(1,5,0), fpath=__file__,
+                             commit='22ed445', reponame='holoviews')"""
+echo "__version__._commit_count=121"
+echo
+echo "4. Remember to update meta.yaml. E.g:"
+echo
+# Could grep to ensure match here....
+echo "version: $DEV_VERSION"
+echo
+echo "5. It might be helpful to clear the conda-bld directory in miniconda.."
+echo
+
+read -p "Continue (y/n)? " -n 1 -r
+echo    # (optional) move to a new line
+if [[ $REPLY =~ ^[Yy]$ ]]
+then
+cp -r $(pwd) ../holoviews-dev
+cd ../holoviews-dev
+
+echo "Moving to directory:"
+echo $(pwd)
+
+echo "Removing unwanted .DS_Store files"
+# Remove .DS_Store files
+find . -name '*.DS_Store' -type f -delete
+# Remove __pycache__, *.pyc and checkpoint folders
+echo "Removing .pyc files, .ipynb_checkpoints and __pycache__ directories"
+find . | \
+  grep -E "(__pycache__|\.pyc$|.ipynb_checkpoints)" | \
+  xargs rm -rf
+
+echo "Cleaning doc directory"
+rm -Rf doc/_build/
+rm -Rf doc/nbpublisher
+rm -Rf doc/builder
+rm -Rf doc/test_data
+
+echo "Building Python 2 version"
+conda build --python 2.7 .
+echo "Building Python 3.4 version"
+conda build --python 3.4 .
+echo "Building Python 3.5 version"
+conda build --python 3.5 .
+
+
+cd /Users/jstevens/miniconda/conda-bld/
+echo "Moving to directory:"
+echo $(pwd)
+
+echo
+echo "Delete *.pyc files and __pycache__ files"
+echo
+read -p "Conda convert (y/n)? " -n 1 -r
+echo    # (optional) move to a new line
+if [[ $REPLY =~ ^[Yy]$ ]]
+then
+    conda convert -p all osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    conda convert -p all osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    conda convert -p all osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+fi
+
+read -p "Upload (y/n)? " -n 1 -r
+echo    # (optional) move to a new line
+if [[ $REPLY =~ ^[Yy]$ ]]
+then
+    echo "Uploading"
+    # Python 2.7
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    # Python 3.4
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    # Python 3.5
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+fi
+
+echo "Done"
+fi
+
+```
