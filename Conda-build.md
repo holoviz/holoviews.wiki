@@ -126,23 +126,23 @@ if [[ $REPLY =~ ^[Yy]$ ]]
 then
     echo "Uploading"
     # Python 2.7
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2 -l dev
+    anaconda upload win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2 -l dev
+    anaconda upload win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2 -l dev
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2 -l dev
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2 -l dev
     # Python 3.4
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2 -l dev
+    anaconda upload win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2 -l dev
+    anaconda upload win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2 -l dev
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2 -l dev
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2 -l dev
     # Python 3.5
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2 -l dev
+    anaconda upload win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2 -l dev
+    anaconda upload win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2 -l dev
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2 -l dev
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2 -l dev
 fi
 
 echo "Done"
