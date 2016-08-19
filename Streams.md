@@ -18,6 +18,10 @@ Definitions
 
 * Attaching: Supplying a HoloViews object as an argument to the stream object.
 
+* Client-side interaction: Streams can optionally define behaviors to occur client-side only. E.g cross-hair following the mouse as the (x,y) tuples are generated. Involves BokehJS interacting with the plot client-side.
+
+
+
 * InteractiveMap: A DynamicMap with streams specified. This might imply two things (1) event information is supplying as keyword arguments to the callable, to inform the creation of new elements (2) If the stream is not attached it is automatically attached to the element created by the DynamicMap.
 
 
@@ -26,8 +30,10 @@ Container structure
 
 [[http://assets.holoviews.org/nesting-diagram.png]]
 
-Streams
-=======
+Possible Streams
+================
+
+
 
 
 
