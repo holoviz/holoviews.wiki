@@ -12,7 +12,7 @@ Definitions
          via a stream.
 
 * Listening (client side): Declaring that Javascript events on the client side are communicated to Python
-                            via a stream. Includes knowing which bit of the bokeh plot you are listening to.
+                           via a stream. Includes knowing which bit of the bokeh plot you are listening to.
       
 * Listening (server side): Calling a Python callable with event information.
 
@@ -39,29 +39,106 @@ Container structure
 
 [[http://assets.holoviews.org/nesting-diagram.png]]
 
-Possible Streams
+Screen Space Streams (current Bokeh only)
+====================
+
+Screen-space: MouseX, MouseY, MouseXY (tuple), AxisRangeX, AxisRangeXY, AxisRangeXY (tuple), BoxSelection
+
+Default kwarg name: 'x', 'y', 'xy', 'xrange', 'yrange', 'xyrange', 'box' [Can be overridden i.e via string argument to stream.]
+
+Syntax: MouseX() [defaults to 'x'] MouseY('y2') [explicit] FancyMultiStream({'x':'x3', 'y':'y3'})
+
+Constraints: Screenspace streams can be attached anywhere in the hierarchy from HoloMaps down.
+
+
+Object Space Streams
+====================
+
+``ElementSelector``, ``DataSelector``
+
+Default kwarg name: 'selection', 'selection' (NdOverlay subselection for ElementSelector, element slice for ``DataSelector``)
+
+
+Constraints: ElementSelector can only apply to NdOverlays. DataSelector only applies to naked elements.
+
+
+Event processing
 ================
 
+* Python is generally called in response to events in Javascript.
+
+* Throttling is handled automatically. All asynchronous.
+
+Technical details
+=================
+
+* Plotting code is aware of streams because streams maintains a registry. This registry is essentially a mapping from object to stream (including DynamicMap). This is an 'attachment registry'.
+
+* Plotting code sets up listening on the client side, based on the type of event (stream type) and the corresponding Bokeh visual objects (JS). Open JS-> Stream communication. The plotting code may need to set up an association (i.e a way of getting a handle on the stream object) to set up communication. This is also the point, client-side (i.e pure BokehJS) interaction could be set up.
+
+* JS in Bokeh does two things: (1) update all streams with new values (2) tell the plot(s) to update.
+
+Where does the Javascript go?
+=============================
+
+In ascending preference order:
+
+* Option 1: Strings in Python (*shudder*) associated with each Stream class.
+
+* Option 2: Separate folder full of templates.
+
+* Option 3: Single template file? E.g if only a little code is needed each time.
+
+* Option 4: Maybe at least 2 files, one for stream information, client-side interaction should be separate
+
+* Option 5: Use Bokeh model knowledge to know what to update and avoid Javascript.
+
+* Option 6: Option 5 and Bokeh have their own system for adding interaction.
+
+Plan
+====
+
+
+* Philipp and JL: Decide on Stream API (baseclass) and how DynamicMap handles streams (JL can write that). Monday.
+
+* JL: Write Stream that are outside of bokeh subpackage.
+
+* JL: Stream example that is JS independent.
+
+* JL: Write unit tests for Streams as pure Python objects. i.e for baseclass that is JS independent.
+
+* JL: Test and write notebooks based on this system.
+
+* Philipp: BokehJS stuff and plotting code. Abstract out as much as possible to plotting/util as possible.
+
+* Philipp: The code in Javascript that calls kernel.execute to update streams. Can a chunk of this be generic Javascript that isn't Bokeh related? i.e generic stream updating code in JS? Even has an mini API?
+
+* Future work: Get rid of plotting callback system?
+
+* Plotting code can warn/automatically enable a Bokeh tool if it finds a stream that needs it.
+
+Mini-example
+=============
+
+
+A plot that has a VLine at the mouse x position.
+
+```python
+hv.DynamicMap(lambda xpos: hv.VLine(xpos), kdims=[], streams=[hv.plotting.bokeh.streams.MouseX('xpos')])
+```
+
+A collection of points that when selected results in an HLine at the mean value.
+
+```python
+points = hv.Points(np.random.rand(10,2))
+stream = DataSelector(target=points)
+points * hv.DynamicMap(lambda selection: hv.HLine(selection['y'].mean()), kdims=[], streams=[stream])
+```
 
 
 
+Future Work
+===========
 
-
-[x,y,boxselection, axis ranges] - subfigure
-
-
-objectselector - [Selection of elements or data within elements]
-
-return selector
-
---------
-
-
-
-
-
-
-
-
-button events?
+Currently MouseX, MouseY, MouseXY isn't entirely straighforward. Maybe button events?
 
