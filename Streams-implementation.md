@@ -49,10 +49,14 @@ streams.py at the top level
 
 NOTE: The update method does NOT just set its argument to .value as the kwarg names may be from defaults. Therefore when non-default, a dictionary remapping is needed.
 
+update(dict) and  Streams.trigger([s1,s2,s3]) s1...s3 are uuid strings or stream instances.
+
+Streams have a find classmethod that returns the set of streams that have a specific target object. Returns a set.
+
 
 * PR2: Implement subclasses e.g MouseX, MouseY, MouseXY completely generic. E.g Parameterized -> Stream -> hv.core.streams.MouseX -> hv.plotting.bokeh.streams.MouseX. Alternatively, backends somehow register their specific hooks/code to make the generic streams concrete.
 
-E.g MouseX.implementation('bokeh', bokeh_code)
+E.g MouseX.implementation('bokeh', bokeh_code) 
 E.g MouseX.implementation('matplotlib', mpl_code)
 
 In principle, we both prefer the latter approach.
