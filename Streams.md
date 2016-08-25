@@ -39,7 +39,7 @@ Container structure
 
 [[http://assets.holoviews.org/nesting-diagram.png]]
 
-Screen Space Streams (current Bokeh only)
+Data Space Streams (current Bokeh only)
 ====================
 
 Screen-space: MouseX, MouseY, MouseXY (tuple), AxisRangeX, AxisRangeY, AxisRangeXY (tuple), BoxSelection
