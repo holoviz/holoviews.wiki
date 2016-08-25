@@ -42,7 +42,7 @@ Container structure
 Data Space Streams (current Bokeh only)
 ====================
 
-Screen-space: MouseX, MouseY, MouseXY (tuple), AxisRangeX, AxisRangeY, AxisRangeXY (tuple), BoxSelection
+Screen-space: MouseX, MouseY, MouseXY (tuple), AxisRangeX, AxisRangeY, AxisRangeXY (tuple), BoxSelection, Keyboard, MouseEvent.
 
 Default kwarg name: 'x', 'y', 'xy', 'xrange', 'yrange', 'xyrange', 'box' [Can be overridden i.e via string argument to stream.]
 
