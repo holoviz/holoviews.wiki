@@ -21,8 +21,8 @@ As beautiful ascii art:
 
   (3) the backend dependent code that updates plots. 
 
-Plotting backend AND widget library independent.
+  The widget manager is plotting backend AND widget library independent.
 
-* Backend-dependent plotting code used by widget manager to update the plots appropriate.
+* Backend-dependent plotting code is used by widget manager to update the plots appropriately.
 
 * Layout manager is an optional idea to work with things such as widget placement.
