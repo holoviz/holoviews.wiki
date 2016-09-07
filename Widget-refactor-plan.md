@@ -15,7 +15,7 @@ As beautiful ascii art:
 
 * Widget manager mediates between three things:
 
-  (1) Python via Comms OR JS driving holomaps
+  (1) Python via Comms OR driving holomaps directly.
 
   (2) Rendered widgets that supply values 
 
