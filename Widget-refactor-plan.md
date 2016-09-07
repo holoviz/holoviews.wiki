@@ -21,8 +21,8 @@ As beautiful ascii art:
 
   (3) the backend dependent code that updates plots. 
 
-  The widget manager is plotting backend AND widget library independent.
+  The widget manager is plotting backend AND widget library independent. Should be pure JS but may need to know about Jupyter Comms for instance.
 
-* Backend-dependent plotting code is used by widget manager to update the plots appropriately.
+* Backend-dependent plotting code is used by widget manager to update the plots appropriately. E.g bokehJS.
 
 * Layout manager is an optional idea to work with things such as widget placement.
