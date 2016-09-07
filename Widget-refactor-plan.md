@@ -26,3 +26,5 @@ As beautiful ascii art:
 * Backend-dependent plotting code is used by widget manager to update the plots appropriately. E.g bokehJS.
 
 * Layout manager is an optional idea to work with things such as widget placement.
+
+The widget manager possibly declares what types of values it needs from the widget system which builds the sliders/dropdowns etc to supply those values.
