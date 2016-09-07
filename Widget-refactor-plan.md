@@ -28,3 +28,5 @@ As beautiful ascii art:
 * Layout manager is an optional idea to work with things such as widget placement.
 
 The widget manager possibly declares what types of values it needs from the widget system which builds the sliders/dropdowns etc to supply those values.
+
+Perhaps there is also a DataSource that plugs into the widget manager which may be a CommsDataSource of a StaticDataSource (base64 for holomaps)or JSON data for bokeh.
