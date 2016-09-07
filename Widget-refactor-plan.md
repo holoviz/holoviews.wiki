@@ -1,0 +1,26 @@
+As beautiful ascii art:
+
+
+```
+   [Layout manager]
+                |
+             (optional)
+                 |                                         - [Backend dependent plot updating code] -> [Update plot]
+    [Widget system with simple API ] -> [Widget Manager] -|
+                                                           -  [Talk to Python (comms)] OR [ Drive Holomap display]
+```
+
+
+* Widget system: Renders widgets, supplies key:value pairs. GUI dependent (e.g JQueryUI).
+
+* Widget manager mediates between three things:
+
+  (1) Python via Comms OR JS driving holomaps 
+  (2) Rendered widgets that supply values 
+  (3) the backend dependent code that updates plots. 
+
+Plotting backend AND widget library independent.
+
+* Backend-dependent plotting code used by widget manager to update the plots appropriate.
+
+* Layout manager is an optional idea to work with things such as widget placement.
