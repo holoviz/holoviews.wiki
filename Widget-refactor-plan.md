@@ -11,7 +11,7 @@ As beautiful ascii art:
 ```
 
 
-* Widget system: Renders widgets, supplies key:value pairs. GUI dependent (e.g JQueryUI).
+* Widget system simply renders widgets in the browser, supplying key:value pairs. GUI dependent (e.g JQueryUI).
 
 * Widget manager mediates between three things:
 
