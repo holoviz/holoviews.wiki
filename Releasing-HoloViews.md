@@ -112,7 +112,7 @@ echo
 echo "1. Make sure you are signed in to the right anaconda account"
 echo "   anaconda login"
 echo
-echo "3. Make sure to specify the version to this script e.g 1.5.1dev2"
+echo "3. Make sure to specify the version (<next major version>devX) to this script e.g 1.7dev2"
 DEV_VERSION=$1
 
 echo "3. Make sure that the commit SHA and commit number is set in __version__:"
@@ -121,12 +121,16 @@ echo """
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
                              commit='22ed445', commit_count=121, reponame='holoviews')"""
 echo
+echo "Use git describe (without the g prefix!) and holoviews.__version__ to find the appropriate values."
+echo
 echo "4. Remember to update meta.yaml. E.g:"
 echo
 # Could grep to ensure match here....
 echo "version: $DEV_VERSION"
 echo
-echo "5. It might be helpful to clear the conda-bld directory in miniconda.."
+echo "5. Make sure to tag with a REGULAR tag e.g \`git tag v1.7dev2\` and then \`git push --tags\`"
+echo
+echo "6. It might be helpful to clear the conda-bld directory in miniconda.."
 echo
 
 read -p "Continue (y/n)? " -n 1 -r
@@ -184,26 +188,25 @@ if [[ $REPLY =~ ^[Yy]$ ]]
 then
     echo "Uploading"
     # Python 2.7
-    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
     # Python 3.4
-    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
     # Python 3.5
-    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
 fi
 
 echo "Done"
 fi
-
 ```
