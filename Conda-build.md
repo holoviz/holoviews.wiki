@@ -61,6 +61,7 @@ version such as 1.6.3. Note that although this scheme is expected
 development version such as 1.7.1dev1 wouldn't be allowed but
 there would need to be a good reason to have such a release.
 
+### Setting ``__version__``
 
 1. Set ``param.Version`` with a commit SHA and a commit_count, for instance:
 
