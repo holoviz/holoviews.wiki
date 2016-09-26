@@ -72,7 +72,7 @@ __version__ = param.Version(release=(1,5,0), fpath=__file__,
                             commit="2f6bbca", reponame='holoviews', commit_count=87)
 ```
 
-**NOTE: The commit should be an actually commit as the version and git describe add a 'g' prefix to the SHA!**
+**NOTE: The commit value should be an actual SHA as listed in by ``git log``. The version returned by  ``git describe`` add 'g' as a prefix so beware!**
 
 ### 2. Update ``meta.yaml``
 
