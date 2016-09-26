@@ -60,8 +60,6 @@ pyclean .
 
 In file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
 
-```
-
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
 
 ```bash
