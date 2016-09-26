@@ -61,9 +61,9 @@ version such as 1.6.3. Note that although this scheme is expected
 development version such as 1.7.1dev1 wouldn't be allowed but
 there would need to be a good reason to have such a release.
 
-### Setting ``__version__``
+### 1. Setting ``__version__``
 
-1. Set ``param.Version`` with a commit SHA and a commit_count, for instance:
+Set ``param.Version`` with a commit SHA and a commit_count (leaving the release tuple alone), for instance:
 
 ```python
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
@@ -72,7 +72,10 @@ __version__ = param.Version(release=(1,5,0), fpath=__file__,
 
 **NOTE: The commit should be an actually commit as the version and git describe add a 'g' prefix to the SHA!**
 
-2. The corresponding meta.yaml should be marked with the bumped version. In this case ``1.5.1dev1``.
+### 2. Update ``meta.yaml``
+
+The corresponding meta.yaml should be marked with the appropriate version (see above).
+In this case ``1.6dev1``, assuming that this development version hasn't already been released.
 
 
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
