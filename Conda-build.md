@@ -28,17 +28,21 @@ Instructions
 
 # Conda
 
-## Don't forget to build for Python 3 versions!
+Update the version in the meta.yml.
 
-Run this first:
+**Don't forget to build for Python 3 versions!**
+
+For instance, run the following (then the same for 3.4 and 2.7):
 
 ```
-conda build --python 3.4 .
+conda build --python 3.5 .
 ```
+
+Make sure to delete cruft (namely .pyc files) from the generate archives. On linux you can run  ``pyclean . `` and in file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
 
 ## DEVELOPMENT VERSIONS
 
-1. Something like this:
+1. Set ``param.Version`` with something like this:
 
 ```python
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
@@ -50,15 +54,6 @@ __version__._commit_count=87
 
 2. The corresponding meta.yaml should be marked with the bumped version. In this case ``1.5.1dev1``.
 
-## Tips
-
-On linux:
-
-```
-pyclean .
-```
-
-In file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
 
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
 
