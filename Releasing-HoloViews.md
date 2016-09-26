@@ -74,6 +74,13 @@ __version__ = param.Version(release=(1,5,0), fpath=__file__,
 
 **NOTE: The commit value should be an actual SHA as listed in by ``git log``. The version returned by  ``git describe`` add 'g' as a prefix so beware!**
 
+A short SHA is 7 characters long by default. You can use ``git describe`` to get it (dropping the initial 'g'!)
+or alternatively:
+
+```bash
+git rev-parse --short HEAD
+```
+
 ### 2. Update ``meta.yaml``
 
 The corresponding meta.yaml should be marked with the appropriate version (see above).
