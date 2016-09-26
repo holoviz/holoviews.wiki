@@ -15,6 +15,8 @@ Note that this is an annotated tag. You can then mark this as a release on githu
 git push --tags
 ```
 
+**Note:** Do not use annotated tags for development releases!
+
 If you try to do the release entirely on GitHub, an annotated tag *isn't* generated which means it will not work properly with ``param.Version``
 
 Instructions
@@ -93,6 +95,14 @@ import holoviews; str(holoviews.__version__)
 The corresponding meta.yaml should be marked with the appropriate version (see above).
 In this case ``1.6dev1``, assuming that this development version hasn't already been released.
 
+### 3. Git tag
+
+Development version tags should *not* be annotated tags. For instance, use:
+
+```bash
+git tag v1.7dev2
+git push --tags
+```
 
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
 
