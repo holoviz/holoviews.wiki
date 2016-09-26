@@ -42,12 +42,31 @@ Make sure to delete cruft (namely .pyc files) from the generate archives. On lin
 
 ## DEVELOPMENT VERSIONS
 
-1. Set ``param.Version`` with something like this:
+### Version names
+
+Our goal is to keep development versions consistent with release
+versions but also to make it easy to decide on the next
+development version without having to decide whether the
+next release version is minor or major. For this reason, the
+expected convention is to tag with <next major version>devX where
+X is a monotonically increasing integer starting from 1 e.g
+``1.7dev2``, ``1.8dev1`` etc.
+
+The idea is that minor versions typically correspond to critical
+fixes made shortly after release and so we do not expect
+development versions between minor versions. With the proposed
+scheme, there is no issue if 1.7dev1 is released before a minor
+version such as 1.6.3. Note that although this scheme is expected
+(and recommended), it isn't strict either. There is no reason a
+development version such as 1.7.1dev1 wouldn't be allowed but
+there would need to be a good reason to have such a release.
+
+
+1. Set ``param.Version`` with a commit SHA and a commit_count, for instance:
 
 ```python
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
-                            commit="2f6bbca", reponame='holoviews')
-__version__._commit_count=87
+                            commit="2f6bbca", reponame='holoviews', commit_count=87)
 ```
 
 **NOTE: The commit should be an actually commit as the version and git describe add a 'g' prefix to the SHA!**
