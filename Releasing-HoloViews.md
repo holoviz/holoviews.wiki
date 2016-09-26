@@ -81,7 +81,11 @@ or alternatively:
 git rev-parse --short HEAD
 ```
 
-The ``commit_count`` can be quickly found in IPython using ``import holoviews; str(holoviews.__version__)``.
+The ``commit_count`` can be quickly found in IPython using:
+
+ ```python
+import holoviews; str(holoviews.__version__)
+```.
 
 ### 2. Update ``meta.yaml``
 
