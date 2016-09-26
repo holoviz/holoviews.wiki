@@ -166,7 +166,9 @@ echo "Building Python 3.5 version"
 conda build --python 3.5 .
 
 
-cd /Users/jstevens/miniconda/conda-bld/
+# BEWARE! MAY BE /miniconda/ OR /miniconda2/
+
+cd /Users/jstevens/miniconda2/conda-bld/
 echo "Moving to directory:"
 echo $(pwd)
 
@@ -188,23 +190,23 @@ if [[ $REPLY =~ ^[Yy]$ ]]
 then
     echo "Uploading"
     # Python 2.7
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
+    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py27_0.tar.bz2
     # Python 3.4
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
+    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py34_0.tar.bz2
     # Python 3.5
-    anaconda upload osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
-    anaconda upload linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
 fi
 
 echo "Done"
