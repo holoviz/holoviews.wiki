@@ -60,18 +60,6 @@ pyclean .
 
 In file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
 
-## For PyPI uploads
-
-* First the usual sdist process. e.g:
-
-```bash
-HOLOVIEWS_RELEASE=True python setup.py sdist
-```
-
-* Then after ``conda install binstar`` (if necessary):
-
-```bash
-binstar upload dist/holoviews-1.2.0.tar.gz
 ```
 
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
