@@ -95,8 +95,7 @@ echo "3. Make sure that the commit SHA and commit number is set in __version__:"
 
 echo """
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
-                             commit='22ed445', reponame='holoviews')"""
-echo "__version__._commit_count=121"
+                             commit='22ed445', commit_count=121, reponame='holoviews')"""
 echo
 echo "4. Remember to update meta.yaml. E.g:"
 echo
