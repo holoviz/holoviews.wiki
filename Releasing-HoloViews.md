@@ -175,7 +175,7 @@ echo "Moving to directory:"
 echo $(pwd)
 
 echo
-echo "Delete *.pyc files and __pycache__ files"
+echo "Make sure to LEAVE cruft such as *.pyc files and __pycache__ files"
 echo
 read -p "Conda convert (y/n)? " -n 1 -r
 echo    # (optional) move to a new line
