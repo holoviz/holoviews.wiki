@@ -42,7 +42,9 @@ For instance, run the following (then the same for 3.4 and 2.7):
 conda build --python 3.5 .
 ```
 
-Make sure to delete cruft (namely .pyc files) from the generate archives. On linux you can run  ``pyclean . `` and in file roller, delete cruft with ``*.pyc`` and ``*DS*Store``.
+Make sure to delete cruft such as notebook checkpoints and .DS_Store files from the generate archives. In file roller, you can use the pattern ``*DS*Store`` for deletion.
+
+**NOTE:** In recent conda versions you *have* to ship .pyc files, \_\_pycache\_\_ directories and other cruft. Do not remove!
 
 ## DEVELOPMENT VERSIONS
 
