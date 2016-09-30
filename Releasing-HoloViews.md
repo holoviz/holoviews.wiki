@@ -32,6 +32,15 @@ Instructions
 
 # Conda
 
+
+Add build.sh:
+
+
+```bash
+#!/bin/bash
+$PYTHON setup.py install
+```
+
 Update the version in the meta.yml.
 
 **Don't forget to build for Python 3 versions!**
