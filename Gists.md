@@ -1,1 +1,0 @@
-We recommend using gists for specialise HoloViews plotting classes/objects that are not sufficient for inclusion in a new toolbox.
