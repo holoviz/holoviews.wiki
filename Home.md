@@ -1,6 +1,3 @@
-
-Welcome to the HoloViews Developer wiki!
-
 This wiki is for HoloViews developers only. 
 
 HoloViews users have their own dedicated wiki in [holoviews-contrib](https://github.com/ioam/holoviews-contrib/wiki).
