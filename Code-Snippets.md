@@ -1,4 +1,12 @@
 
+# Anaconda markdown
+
+Generate a markdown description from the README using:
+
+```bash
+pandoc --from=rst --to=markdown --output=README.md README.rst
+```
+
 # Favicon
 
 A circular crop (807x807) of this:
