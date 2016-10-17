@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-A collection of tips/tricks/notes about holoviews that could eventually become tutorial material:
+A collection of tips/tricks/notes about holoviews that could eventually be added to contrib:
 
 ### Trick 1
 
