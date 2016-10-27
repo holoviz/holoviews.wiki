@@ -1,5 +1,5 @@
 
-** Don't forget to shit dev.holoviews.org over to holoviews.org! **
+**Don't forget to shit dev.holoviews.org over to holoviews.org!**
 
 # Conda-forge
 
