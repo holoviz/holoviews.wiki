@@ -1,4 +1,6 @@
 
+** Don't forget to shit dev.holoviews.org over to holoviews.org! **
+
 # Conda-forge
 
 Conda-forge https://github.com/conda-forge provides a github organisation for sharing conda recipes, and a conda channel for handling the built artifacts.
