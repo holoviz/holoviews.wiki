@@ -98,7 +98,12 @@ version such as 1.6.3. Note that although this scheme is expected
 development version such as 1.7.1dev1 wouldn't be allowed but
 there would need to be a good reason to have such a release.
 
-### 1. Setting ``__version__``
+### 1. Update setup.py version
+
+This happens first as it is an actual commit. Set the version to the dev name e.g ``1.7dev4``. This is for
+people pip installing against the dev release tag.
+
+### 2. Setting ``__version__``
 
 Set ``param.Version`` with a commit SHA and a commit_count (leaving the release tuple alone), for instance:
 
@@ -123,12 +128,12 @@ The ``commit_count`` can be quickly found in IPython using:
 import holoviews; str(holoviews.__version__)
 ```
 
-### 2. Update ``meta.yaml``
+### 3. Update ``meta.yaml``
 
 The corresponding meta.yaml should be marked with the appropriate version (see above).
 In this case ``1.6dev1``, assuming that this development version hasn't already been released.
 
-### 3. Git tag
+### 4. Git tag
 
 Development version tags should *not* be annotated tags. For instance, use:
 
@@ -136,6 +141,7 @@ Development version tags should *not* be annotated tags. For instance, use:
 git tag v1.7dev2
 git push --tags
 ```
+
 
 Here is the very rough script I use to help automate the dev process. Note, this isn't production quality so use at your own risk!
 
