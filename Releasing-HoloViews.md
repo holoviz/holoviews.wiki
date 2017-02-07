@@ -147,14 +147,15 @@ Here is the very rough script I use to help automate the dev process. Note, this
 
 ```bash
 #!/bin/bash
+echo "1. Make sure to update the setup.py version e.g 1.7dev4" 
 echo
-echo "1. Make sure you are signed in to the right anaconda account"
+echo "2. Make sure you are signed in to the right anaconda account"
 echo "   anaconda login"
 echo
 echo "3. Make sure to specify the version (<next major version>devX) to this script e.g 1.7dev2"
 DEV_VERSION=$1
 
-echo "3. Make sure that the commit SHA and commit number is set in __version__:"
+echo "4. Make sure that the commit SHA and commit number is set in __version__:"
 
 echo """
 __version__ = param.Version(release=(1,5,0), fpath=__file__,
@@ -162,14 +163,14 @@ __version__ = param.Version(release=(1,5,0), fpath=__file__,
 echo
 echo "Use git describe (without the g prefix!) and holoviews.__version__ to find the appropriate values."
 echo
-echo "4. Remember to update meta.yaml. E.g:"
+echo "5. Remember to update meta.yaml. E.g:"
 echo
 # Could grep to ensure match here....
 echo "version: $DEV_VERSION"
 echo
-echo "5. Make sure to tag with a REGULAR tag e.g \`git tag v1.7dev2\` and then \`git push --tags\`"
+echo "6. Make sure to tag with a REGULAR tag e.g \`git tag v1.7dev2\` and then \`git push --tags\`"
 echo
-echo "6. It might be helpful to clear the conda-bld directory in miniconda.."
+echo "7. It might be helpful to clear the conda-bld directory in miniconda.."
 echo
 
 read -p "Continue (y/n)? " -n 1 -r
@@ -203,6 +204,8 @@ echo "Building Python 3.4 version"
 conda build --python 3.4 .
 echo "Building Python 3.5 version"
 conda build --python 3.5 .
+echo "Building Python 3.6 version"
+conda build --python 3.6 .
 
 
 # BEWARE! MAY BE /miniconda/ OR /miniconda2/
@@ -221,6 +224,7 @@ then
     conda convert -p all osx-64/holoviews-$DEV_VERSION-py27_0.tar.bz2
     conda convert -p all osx-64/holoviews-$DEV_VERSION-py34_0.tar.bz2
     conda convert -p all osx-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    conda convert -p all osx-64/holoviews-$DEV_VERSION-py36_0.tar.bz2
 fi
 
 read -p "Upload (y/n)? " -n 1 -r
@@ -246,6 +250,13 @@ then
     anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
     anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py35_0.tar.bz2
     anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py35_0.tar.bz2
+    # Python 3.6
+    anaconda upload -l dev osx-64/holoviews-$DEV_VERSION-py36_0.tar.bz2
+    anaconda upload -l dev win-64/holoviews-$DEV_VERSION-py36_0.tar.bz2
+    anaconda upload -l dev win-32/holoviews-$DEV_VERSION-py36_0.tar.bz2
+    anaconda upload -l dev linux-64/holoviews-$DEV_VERSION-py36_0.tar.bz2
+    anaconda upload -l dev linux-32/holoviews-$DEV_VERSION-py36_0.tar.bz2
+
 fi
 
 echo "Done"
