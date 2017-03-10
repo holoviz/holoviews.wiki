@@ -177,8 +177,9 @@ read -p "Continue (y/n)? " -n 1 -r
 echo    # (optional) move to a new line
 if [[ $REPLY =~ ^[Yy]$ ]]
 then
-cp -r $(pwd) ../holoviews-dev
-cd ../holoviews-dev
+rm -ri  ../holoviews-dev-$DEV_VERSION
+cp -r $(pwd) ../holoviews-dev-$DEV_VERSION
+cd ../holoviews-dev-$DEV_VERSION
 
 echo "Moving to directory:"
 echo $(pwd)
