@@ -60,7 +60,7 @@ Add build.sh:
 
 ```bash
 #!/bin/bash
-$PYTHON setup.py install
+$PYTHON setup.py --quiet install --single-version-externally-managed --record=record.txt
 ```
 
 Update the version in the meta.yml.
