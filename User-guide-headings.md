@@ -24,6 +24,10 @@
 
 * Can explicitly supply rich dimension objects.
 
+### Dimension formatters
+
+* Show example of formatters.
+
 ## Organizing your elements
 
 * Intro paragraph to group/label system.
