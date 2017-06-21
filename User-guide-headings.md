@@ -9,16 +9,16 @@
 
 * Show a curve element with string kdims. Show that kdims promoted to dimension objects.
 
-* Mention mapping from dims to labels, use in methods such as select etc.
+* Mention mapping from dims to labels, explain that it is used in methods such as select as keywords (can link to getting started introduction).
 
 ### Dimension properties
 
-* Description list of what dimensions have. label, unit, range etc.
+* Description list of what parameters dimensions have. label, unit, range etc.
 
 ### Setting properties with redim
 
 * Example of redim to change dimension name.
-* Example of redim.label and redim.range. Explain the other things can be set this way too.
+* Example of redim.label and redim.range. Explain the other parameters can be set this way too.
 
 ### Declaring Dimension objects
 
