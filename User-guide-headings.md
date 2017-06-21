@@ -40,7 +40,7 @@
 
 
 Composing Elements
-------------------
+==================
 
 ## Composing collections of data
 
