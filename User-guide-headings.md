@@ -114,8 +114,8 @@ Plot sizes, backends, output formats and saving to file. There are multiple ways
 ### hv.output
 
 
-Dimensioned Containers
-======================
+*Dimensioned Containers*
+========================
 
 ### Exploring parameter spaces
 
