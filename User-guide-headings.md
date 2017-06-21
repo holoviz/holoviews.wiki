@@ -1,0 +1,101 @@
+*Annotating your Data* 
+=======================
+
+## Specifying dimensionality
+
+* Intro paragraph
+
+### A simple example
+
+* Show a curve element with string kdims. Show that kdims promoted to dimension objects.
+
+* Mention mapping from dims to labels, use in methods such as select etc.
+
+### Dimension properties
+
+* Description list of what dimensions have. label, unit, range etc.
+
+### Setting properties with redim
+
+* Example of redim to change dimension name.
+* Example of redim.label and redim.range. Explain the other things can be set this way too.
+
+### Declaring Dimension objects
+
+* Can explicitly supply rich dimension objects.
+
+## Organizing your elements
+
+* Intro paragraph to group/label system.
+
+### Element group and label
+
+* Declare two elements with group and label.
+* Use them with + and point forward to next guide (composition).
+* Use them with * and customize with opts and point forward to composition/customizing plots.
+
+*Customizing Plots*
+===================
+
+## Core concepts
+
+* Intro paragraph. Separation of presentation/content. Option trees.
+* Renderers control output. utilities to control settings described shortly.
+
+## Visual options and styling
+
+* Intro paragraph explaining 3 types of option.
+  + plot options
+  + style options
+  + normalization options
+
+### Option specification syntax
+
+* Intro to idea of two formats and group/label specificity.
+
+#### Dictionary format.
+
+#### String format.
+
+### %opts
+
+* %opts as a way of specifying things globally.
+* Simple example
+
+### %%opts
+
+* Simple example with group/label. Show that 1. styling local to that cell display 2. changes persist.
+
+### hv.opts
+
+* string format or dict format.
+
+### Option trees
+
+* All these mechanisms affect option trees which can be used directly typically at the library level.
+
+## Customizing output
+
+Plot sizes, backends, output formats and saving to file. There are multiple ways to control these things.
+
+### %output
+
+### %%output
+
+### hv.output
+
+
+*Building Composite Objects* 
+============================
+
+## Nesting hierarchy
+
+* mostly the same as start of current composing data tutorial
+
+## Deep indexing and selecting.
+
+* Link to other user guide but just show that things like select work in a 'deep' way.
+
+## Traversing the hierarchy
+
+* Show map/traverse etc to go through the hierarchy.
