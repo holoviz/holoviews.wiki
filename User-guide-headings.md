@@ -158,9 +158,8 @@ Dimensioned Containers
 * Show map/traverse etc to go through the hierarchy.
 
 
-
-Live Data
----------
+*Live Data*
+===========
 
 * Introduce DynamicMap as a way to dynamically declare and process data which can come from anywhere 
 
