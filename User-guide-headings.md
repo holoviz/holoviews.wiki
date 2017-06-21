@@ -114,6 +114,34 @@ Plot sizes, backends, output formats and saving to file. There are multiple ways
 ### hv.output
 
 
+Dimensioned Containers
+======================
+
+### Exploring parameter spaces
+
+* Discuss exploring multi-dimensional parameter spaces and faceting of data
+
+### Declaring n-dimensional collections
+
+* HoloMaps: Introduce HoloMap as general nd-dimensional space (also mention DynamicMap)
+* Explain keys and key dimensions and using select and indexing
+* Explain semantics of the widgets and point forward to streams+custom widgets
+
+### Visual grouping
+
+* Introduce NdOverlay, NdLayout, GridSpace by casting between the containers
+* Example faceting using 2D HoloMap
+
+### Grouping and faceting
+
+* Explain ``.overlay``, ``.layout``, ``.grid`` on HoloMap to facet multi-dimensional space
+* Example using 4D HoloMap
+
+## Large parameter spaces
+
+* DynamicMap: Link to dynamic guide and say that we can do all this dynamically/lazily too
+
+
 *Building Composite Objects* 
 ============================
 
