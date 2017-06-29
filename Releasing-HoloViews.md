@@ -28,7 +28,7 @@ PyPI is very unforgiving of mistakes when uploading a release, even if you attem
 Tag the commit as follows:
 
 ```bash
-git tag -a v1.2 -m 'Version 1.2'
+git tag -a v1.2 -m 'Version 1.2.0'
 ```
 
 Note that this is an annotated tag. You can then mark this as a release on github once you've pushed the tags:
