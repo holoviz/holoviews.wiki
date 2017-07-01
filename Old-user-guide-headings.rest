@@ -9,10 +9,6 @@ These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
 
-* `Customizing Plots <Customizing_Plots.html>`_
-  Applying plot, style and normalization options to control the look
-  and feel of the plotting.
-
 * `Dimensioned Containers <Dimensioned_Containers.html>`_
   Declaring multi-dimensional containers to animate and facet your
   data flexibly. Learn about ``HoloMap``, ``NdOverlay``, ``GridSpace``
