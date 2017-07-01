@@ -1,4 +1,4 @@
-[01:Annotating your Data](./01:Annotating-your-Data)
+[01:Annotating your Data](./01:Annotating-your-Data)<br>
 [02:Composing Elements](./02:Composing-Elements)
 [03:Customizing Plots](./03:Customizing-Plots)
 [04:Dimensioned Containers](./04:Dimensioned-Containers)
