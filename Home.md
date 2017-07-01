@@ -5,4 +5,5 @@ The wiki contains pages to track material missing from the docs (see side bar) a
 
 ## Dev docs:
 
-[Widget refactor](https://github.com/ioam/holoviews/wiki/_Dev-Plan:-Widget-refactor)
+[Releasing HoloView](https://github.com/ioam/holoviews/wiki/_Dev:-Releasing-HoloViews)
+[Widget refactor plan](https://github.com/ioam/holoviews/wiki/_Dev-Plan:-Widget-refactor)
