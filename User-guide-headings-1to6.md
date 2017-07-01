@@ -1,37 +1,6 @@
 *Annotating your Data* 
 =======================
 
-Composing Elements
-==================
-
-
-### Element group and label
-
-* Declare two elements with group and label.
-* Use them with + and point forward to next guide (composition).
-* Use them with * and customize with opts and point forward to composition/customizing plots.
-
-
-## Composing collections of data
-
-* Composition is about putting heterogeneous data into a collection with both a visual representation and a way to group and access your data.
-
-### Composition operators (+ and *)
-
-* Introduce * and + (maybe <<) as ways of quickly composing Elements into Overlays and Layouts
-
-### Accessing and naming your data
-
-* Accessing data on collections and giving them names by defining group, label
-
-### Working with Overlays
-
-* Overview of Overlay API: creating from list, using .get to get layer
-
-### Working with Layouts
-
-* Overview of Layout API: construct from list, introduce .cols
-
 
 *Customizing Plots*
 ===================
