@@ -8,12 +8,6 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-
-* `Tabular Datasets <Tabular_Datasets.html>`_
-  Loading and wrapping tabular datasets in HoloViews using NumPy,
-  pandas and dask and flexibly exploring the dataset using selection,
-  grouping and aggregation.
-
 * `Gridded Datasets <Gridded_Datasets.html>`_
   Loading and wrapping gridded dataset in HoloViews using NumPy and
   XArray to flexibly explore and visualize labelled n-dimensional
