@@ -1,38 +1,3 @@
-
-# Anaconda markdown
-
-Generate a markdown description from the README using:
-
-```bash
-pandoc --from=rst --to=markdown --output=README.md README.rst
-```
-
-Here are the badges in markdown format:
-
-```
-[![PyPI](https://img.shields.io/pypi/v/holoviews.svg)](https://pypi.python.org/pypi/holoviews)
-[![Conda](https://anaconda.org/ioam/holoviews/badges/installer/conda.svg)](https://anaconda.org/ioam/holoviews)
-[![Downloads](https://anaconda.org/ioam/holoviews/badges/downloads.svg)](https://anaconda.org/ioam/holoviews)
-[![BuildStatus](https://travis-ci.org/ioam/holoviews.svg?branch=master)](https://travis-ci.org/ioam/holoviews)
-[![holoviewsDocs](http://buildbot.holoviews.org:8010/png?builder=website)](http://buildbot.holoviews.org:8010/waterfall)
-[![Coveralls](https://img.shields.io/coveralls/ioam/holoviews.svg)](https://coveralls.io/r/ioam/holoviews)
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ioam/holoviews?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![MyBinder](http://mybinder.org/badge.svg)](http://mybinder.org/repo/ioam/holoviews-contrib)
-```
-
-# Favicon
-
-A circular crop (807x807) of this:
-
-```python
-%%output size=200
-%%opts Contours (color='w' linewidth=5)
-data = np.load('mandelbrot.npy')
-operation.contours(Image(data), levels=[0.1])
-```
-
-Passed through [this website](http://realfavicongenerator.net/) then use the ``.ico`` file.
-
 # Exploring Data Obtaining NASA imagery and Weather Data
 
 The script below will load the NASA satellite wind speed imagery of Hurricane Katrina that was used in the Exploring Data Tutorial.
