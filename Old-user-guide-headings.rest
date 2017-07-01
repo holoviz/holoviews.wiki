@@ -9,13 +9,6 @@ These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
 
-
-* `Transforming Elements <Transforming_Elements.html>`_
-  Applying and declaring ``Operations`` that transform your allowing
-  you to define the building blocks of a data analysis pipeline and
-  quickly explore and visualize the effect of different parameters on
-  your data.
-
 * `Responding to Events <Responding_to_Events.html>`_
   Effectively using ``Streams`` to dynamically control and drive your
   visualizations by responding to user defined events such as custom
