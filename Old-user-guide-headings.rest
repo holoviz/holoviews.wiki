@@ -8,9 +8,7 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-* `Indexing and Selecting Data <Indexing_and_Selecting_Data.html>`_
-  Effectively indexing and selecting subsets of the data on the
-  different HoloViews datastructures.
+
 
 * `Transforming Elements <Transforming_Elements.html>`_
   Applying and declaring ``Operations`` that transform your allowing
