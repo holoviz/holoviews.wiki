@@ -1,36 +1,9 @@
 *Annotating your Data* 
 =======================
 
-## Specifying dimensionality
+Composing Elements
+==================
 
-* Intro paragraph
-
-### A simple example
-
-* Show a curve element with string kdims. Show that kdims promoted to dimension objects.
-
-* Mention mapping from dims to labels, explain that it is used in methods such as select as keywords (can link to getting started introduction).
-
-### Dimension properties
-
-* Description list of what parameters dimensions have. label, unit, range etc.
-
-### Setting properties with redim
-
-* Example of redim to change dimension name.
-* Example of redim.label and redim.range. Explain the other parameters can be set this way too.
-
-### Declaring Dimension objects
-
-* Can explicitly supply rich dimension objects.
-
-### Dimension formatters
-
-* Show example of formatters.
-
-## Organizing your elements
-
-* Intro paragraph to group/label system.
 
 ### Element group and label
 
@@ -38,9 +11,6 @@
 * Use them with + and point forward to next guide (composition).
 * Use them with * and customize with opts and point forward to composition/customizing plots.
 
-
-Composing Elements
-==================
 
 ## Composing collections of data
 
