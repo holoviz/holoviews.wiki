@@ -37,6 +37,12 @@ Note that this is an annotated tag. You can then mark this as a release on githu
 git push --tags
 ```
 
+Our README is now in markdown and PyPI accepts RST. Conversion with pandoc:
+
+```
+pandoc --from=markdown --to=rst --output=README.rst README.md
+```
+
 **Note:** Do not use annotated tags for development releases!
 
 If you try to do the release entirely on GitHub, an annotated tag *isn't* generated which means it will not work properly with ``param.Version``
