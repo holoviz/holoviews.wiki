@@ -1,7 +1,8 @@
-This wiki is for HoloViews developers only. 
+Welcome to the HoloViews wiki!
 
-HoloViews users have their own dedicated wiki in [holoviews-contrib](https://github.com/ioam/holoviews-contrib/wiki).
+The wiki contains pages to track material missing from the docs (see side bar) and a few developer wiki pages:
 
-Dev docs:
+
+## Dev docs:
 
 [Widget refactor](https://github.com/ioam/holoviews/wiki/_Dev-Plan:-Widget-refactor)
