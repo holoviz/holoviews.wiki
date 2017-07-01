@@ -3,9 +3,9 @@
 [03:Customizing Plots](./03:Customizing-Plots)
 [04:Dimensioned Containers](./04:Dimensioned-Containers)
 [05:Building Composite Objs](./05:Building-Composite-Objs)
-[06:Live Data [UG]](./06:Live-Data-[UG])
-[07:Tabular Datasets [UG]](./07:Tabular-Datasets-[UG])
-[08:Gridded Datasets](./08:Gridded-Datasets)
+[06:Live Data [UG]](./06:Live-Data-[UG])<br>
+[07:Tabular Datasets [UG]](./07:Tabular-Datasets-[UG])<br>
+[08:Gridded Datasets](./08:Gridded-Datasets)<br>
 [09:Indexing and Selecting](./09:Indexing-and-Selecting)
 [10:Transforming Elements](./10:Transforming-Elements)
 [11:Responding to Events](./11:Responding-to-Events)
