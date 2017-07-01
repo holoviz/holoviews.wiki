@@ -8,11 +8,6 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-* `Gridded Datasets <Gridded_Datasets.html>`_
-  Loading and wrapping gridded dataset in HoloViews using NumPy and
-  XArray to flexibly explore and visualize labelled n-dimensional
-  arrays.
-
 * `Indexing and Selecting Data <Indexing_and_Selecting_Data.html>`_
   Effectively indexing and selecting subsets of the data on the
   different HoloViews datastructures.
