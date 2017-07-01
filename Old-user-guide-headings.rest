@@ -8,9 +8,6 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-* `Live Data <Live_Data.html>`_
-  Introducing ``DynamicMap`` to lazily declare data and generate
-  complex interactive visualizations.
 
 * `Tabular Datasets <Tabular_Datasets.html>`_
   Loading and wrapping tabular datasets in HoloViews using NumPy,
