@@ -8,9 +8,6 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-* `Building Composite Objects <Building_Composite_Objects.html>`_
-  How to build and work with complex composite objects.
-
 * `Live Data <Live_Data.html>`_
   Introducing ``DynamicMap`` to lazily declare data and generate
   complex interactive visualizations.
