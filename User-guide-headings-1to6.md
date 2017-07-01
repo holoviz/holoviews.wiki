@@ -1,18 +1,3 @@
-*Building Composite Objects* 
-============================
-
-## Nesting hierarchy
-
-* mostly the same as start of current composing data tutorial
-
-## Deep indexing and selecting.
-
-* Link to other user guide but just show that things like select work in a 'deep' way.
-
-## Traversing the hierarchy
-
-* Show map/traverse etc to go through the hierarchy.
-
 
 *Live Data*
 ===========
