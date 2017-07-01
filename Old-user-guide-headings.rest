@@ -8,13 +8,6 @@ Core guides
 These user guides provide detailed explanation of some of the core
 concepts in HoloViews:
 
-* `Annotating your Data <Annotating_Data.html>`_
-  How to wrap your data in Element and annotate it with additional
-  metadata to explore and visualize it effectively.
-
-* `Composing Elements <Composing_Elements.html>`_
-  Composing your wrapped data into ``Overlay`` and ``Layout``
-  collections with the ``+`` and ``*`` operators.
 
 * `Customizing Plots <Customizing_Plots.html>`_
   Applying plot, style and normalization options to control the look
