@@ -20,4 +20,5 @@
 [Old user guide headings](./Old-user-guide-headings)<br>
 [Plots and Renderers](./Plots-and-Renderers)<br>
 [Plotting with Bokeh](./Plotting-with-Bokeh)<br>
+[Plotting with Matplotlib](./Plotting-with-Matplotlib)<br>
 [Tips and Tricks](./Tips-and-Tricks)<br>
