@@ -57,13 +57,17 @@ Instructions
 5. Finally, once you are sure it is all perfectly documented, no typos at all etc and contains vaguely the correct files you can use ```HOLOVIEWS_RELEASE=True python setup.py sdist --formats=zip upload```
 6. Make sure to grep the documentation for the old version number and update it as appropriate.
 
-## UPDATE
-
-Now try:
+## UPDATED INSTRUCTIONS
 
 ```
-python setup.py sdist register upload
+pip install twine
 ```
+
+Followed by this miserable process:
+
+1. python setup.py sdist
+2. Use emacs/FileRoller to move ``/examples`` up one directory in the archive generated in ``/dist``.
+3. ``twine upload dist/holoviews-1.8.2.zip`` (setup.py won't work as it insists on sdist before upload)
 
 # Conda
 
