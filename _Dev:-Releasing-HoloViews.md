@@ -63,7 +63,7 @@ Instructions
 pip install twine
 ```
 
-Followed by this miserable process:
+Followed by this:
 
 1. python setup.py sdist
 2. Use emacs/FileRoller to move ``/examples`` up one directory in the archive generated in ``/dist``.
