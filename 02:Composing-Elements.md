@@ -1,3 +1,0 @@
-Missing material:
-
-* ``.get``, ``<<`` operator
