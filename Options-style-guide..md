@@ -1,4 +1,7 @@
 
+* The `.opts()` method call should normally be used immediately before the object is displayed. In a notebook this means it should appear only at the end of a cell, in a script it might mean it should appear just before rendering. One valid exception to this rule is when the contents of .options varies over a list/dict or set comprehension.
+
+
 * If the contents of .options does not fit comfortably in a single line, add a line break immediately afterwards and list the contents with a single extra indent.
 
 ```python
