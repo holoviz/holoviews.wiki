@@ -7,7 +7,7 @@
 
 4. Don't build a giant expression mixing declaration of elements/objects, composition and options. In notebooks this means the expression before `.opts` should be composed of handles and `+` and `*` and nothing else. THERE IS NOW ONE EXCEPTION BELOW. If necessary make new handles on the composed pieces to satisfy this rule or create a new handle on the overall object (e.g called composition) and call `.opts` on that. This is to avoid large, hard to read and potentially rather scary looking expressions and to help split up the declaration of the data/elements/displayed components from their appearance.
 
-5. These rules apply for compositional objects only. For instance, if you are viewing a single element something like `hv.Image(...).options(cmap='jet')` is acceptable if the declaration of the element isn't too long. If it is long, declaring a handle is still recommended (e.g `im.options(cmap='jet')`).
+5. These rules apply for compositional objects only. For instance, if you are viewing a single element something like `hv.Image(...).options(cmap='jet')` is acceptable if the declaration of the element isn't too long. RULES FOR THIS EXPANDED BELOW. If it is long, declaring a handle is still recommended (e.g `im.options(cmap='jet')`).
 If the contents of .options does not fit comfortably in a single line, add a line break immediately afterwards and list the contents with a single extra indent.
 
 6. If the contents of `.opts` does not fit comfortably in a single line, add a line break immediately afterwards and list the contents with a single extra indent.
