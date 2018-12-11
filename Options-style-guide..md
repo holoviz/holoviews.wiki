@@ -25,13 +25,17 @@ Should be:
     opts.Points(size=2, tools=['box_select']))
 ```
 
-* Options should be specified using .options once, immediately before display, where feasible. There are situations where delaying option setting in this way is not reasonable and you would have to use groups or cycles to disambiguate collections of the same element type. In such situations, the recommendation is to associate the .options call as closely as possible to the element when it is created.
+## When to inline the `.opts` call:
+
+1. Options should be specified using `.opts` once, immediately before display, where feasible. There are situations where delaying option setting in this way is not reasonable and you would have to use groups or cycles to disambiguate collections of the same element type. In such situations, the recommendation is to associate the .options call as closely as possible to the element when it is created.
 
 For example, you can use the template `styled_element = hv.Element(data, ...).options(...)` where the goal is to keep the declaration before `.options` as short and as readable as possible (e.g `data` should already be defined as a handle). You should not declare these custom style elements inside larger compositional expressions involving `+` or `*` (or containers such as HoloMap).
 
-* (exception) You can inline a single simple `.opts` call in a composition if the composition is made up of handles. E.g this is okay `penguins * bounds.opts(color='orange', linewidth=6)` but `foo.opts(..) * bar.opts(..)` is not . The `.opts` call is not considered 'simple' if you use the opts utility or if there are more than three or four keywords.
+2. (The exception) You can inline a single simple `.opts` call in a composition if the composition is made up of handles. E.g this is okay `penguins * bounds.opts(color='orange', linewidth=6)` but `foo.opts(..) * bar.opts(..)` is not . The `.opts` call is not considered 'simple' if you use the opts utility or if there are more than three or four keywords.
 
-* Use `title` plot option instead of defining groups just to set a title.
+3. Generally use `title` plot option instead of defining groups just to set a title.
+
+## Formatting the `opts` utility specs in the `.opts` method:
 
 * (optional) In `.options(...)` try to list element names in alphanumeric order (e.g opts.Curve before opts.HLine)
 
