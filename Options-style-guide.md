@@ -37,7 +37,7 @@ For example, you can use the template `styled_element = hv.Element(data, ...).op
 
 ## Formatting the `opts` utility specs in the `.opts` method:
 
-* (optional) In `.options(...)` try to list element names in alphanumeric order (e.g opts.Curve before opts.HLine)
+* (optional) In `.options(...)` try to list element names in alphanumeric order (e.g `opts.Curve` before `opts.HLine`)
 
 * (recommendation) List container type options last (if present) with ``opts.Overlay`` appearing before ``opts.Layout``.
 
@@ -48,6 +48,7 @@ For example, you can use the template `styled_element = hv.Element(data, ...).op
 ## When should I use inline keywords instead of the `opts` utility?
 
 * If as an author you know the keywords offhand you can inline.
+
 * If the keywords are commonly known (e.g height, width, color, cmap, fig_size, title , colorbar, alpha, line_width, size, marker) and there are no more than 3 or 4 of them at once. A keyword can always be considered common if it is mentioned in the immediately surrounding markdown text.
 
 * If you are at all unsure about the keywords, use the `opts` utility. It will help with tab-completion and it is easier to remove it later.
