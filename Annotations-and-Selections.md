@@ -9,6 +9,8 @@ Both linked selections and generalized data annotators require an interactive wa
 
 This means that if selection expressions can define both the data selected *and* then map to an appropriate visual indicator, annotations could be represented as selection expressions paired with metadata (e.g tags, textual descriptions etc). Note that these are called *generalized data* annotators which are unlike the existing polydraw/polyedit annotators (streams) which are more interactive tools to define specialized ROIs (with some metadata) than the more general approach used by linked selections. The freehand draw stream is also a way to define an annotation that is *not* an ROI which is in term different from a generalized freehand annotator that can work across multiple plots in screen space.
 
+**New insight**: For freehand, the 'ROI' is the origin/anchor point and the data is part of the annotation itself (i.e in the JSON blob)
+
 ## Generalized process of making annotations
 
 1. User denote one or more ROI in multi-dimensional space (like linked selections/dim expressions)
